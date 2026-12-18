@@ -4,11 +4,15 @@
 Inspects the source tree without needing a Lean build:
   * the set of files is strictly the fixed project files plus the exact Lean
     modules listed in `manifest.json`;
+  * every module's SHA-256 hash and line count match `manifest.json`, and no
+    square ID is claimed by more than one module;
   * `lakefile.lean` declares an explicit `roots := #[ ... ]` list matching
-    `manifest.json` with zero wildcard globs;
-  * every Lean file imports only Mathlib, Std, Batteries, Lean, or Init;
-  * no Lean code contains `sorry`, `admit`, `sorryAx`, `native_decide`,
-    `axiom` declarations, `unsafe`, `implemented_by`, `extern`, `partial`, or
+    `manifest.json` with zero wildcard globs, `autoImplicit = false`, and
+    `warningAsError = true`;
+  * every library Lean file imports only Mathlib, Std, Batteries, or Init
+    (`import Lean` is permitted only in `scripts/audit_module.lean`);
+  * no library Lean code contains `sorry`, `admit`, `sorryAx`, `native_decide`,
+    `axiom`, `opaque`, `unsafe`, `partial`, `implemented_by`, `extern`, or
     `*_hypothesis` stubs;
   * every square ID belongs to the pure-physics/math domain allowlist
     (`F, S, Q, E, P, A, M, T, L, G`);
@@ -21,6 +25,7 @@ Run `--selftest` to verify that every check rejects planted violations.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -76,10 +81,12 @@ URL = re.compile(r"https?:" + SLASH + SLASH + r"[^\s\"'<>)\]`]+", re.I)
 CODE_RULES = [
     ("unfinished proof", re.compile(r"(?<![A-Za-z0-9_'.])(sorry|admit)(?![A-Za-z0-9_'])|(?<![A-Za-z0-9_'])sorryAx(?![A-Za-z0-9_'])")),
     ("compiler-trusting proof", re.compile(r"(?<![A-Za-z0-9_'.])native_decide(?![A-Za-z0-9_'])")),
-    ("axiom declaration", re.compile(r"(?m)^\s*(?:@\[[^\]]*\]\s*)?(?:private\s+|protected\s+|noncomputable\s+|unsafe\s+)*axiom\s")),
-    ("unsafe/extern escape", re.compile(r"(?m)^\s*(?:@\[[^\]]*\]\s*)?(?:private\s+|protected\s+)*(?:unsafe\s+|partial\s+)|@\[[^\]]*(?:implemented_by|extern)[^\]]*\]")),
+    ("axiom declaration", re.compile(r"(?m)(?:^|\bin\s+)(?:\s*@\[[^\]]*\]\s*)*(?:private\s+|protected\s+|noncomputable\s+|unsafe\s+|\s)*axiom\b")),
+    ("opaque declaration", re.compile(r"(?m)(?:^|\bin\s+)(?:\s*@\[[^\]]*\]\s*)*(?:private\s+|protected\s+|noncomputable\s+|unsafe\s+|\s)*opaque\b")),
+    ("unsafe/partial escape", re.compile(r"(?<![A-Za-z0-9_'.])(unsafe|partial)(?![A-Za-z0-9_'])")),
+    ("compiler override attribute", re.compile(r"(?:@\[|attribute\s*\[)[^\]]*(?:implemented_by|extern)[^\]]*\]")),
     ("hypothesis stub", re.compile(
-        r"(?m)^\s*(?:@\[[^\]]*\]\s*)?(?:private\s+|protected\s+|noncomputable\s+)*"
+        r"(?m)(?:^|\bin\s+)(?:\s*@\[[^\]]*\]\s*)*(?:private\s+|protected\s+|noncomputable\s+|\s)*"
         r"(?:theorem|lemma|def|abbrev|structure|class|instance|opaque)\s+[\w.']*_hypothesis\b")),
 ]
 IMPORT = re.compile(r"(?m)^\s*(?:(?:public|private|meta)\s+)*import(?:\s+all)?\s+((?:[\w.]+|«[^»]+»)+)")
@@ -192,7 +199,9 @@ def check_code(rel: str, text: str) -> list[str]:
     for m in IMPORT.finditer(code):
         name = m.group(1)
         top = name.split(".")[0]
-        if top in ("Mathlib", "Lean", "Std", "Batteries", "Init"):
+        if top in ("Mathlib", "Std", "Batteries", "Init"):
+            continue
+        if rel == "scripts/audit_module.lean" and top == "Lean":
             continue
         if rel == "lakefile.lean" and name == "Lake":
             continue
@@ -205,6 +214,10 @@ def lakefile_roots(text: str) -> tuple[set[str], list[str]]:
     errs: list[str] = []
     if re.search(r"\bglobs\s*:=", code):
         errs.append("lakefile.lean: uses wildcard globs instead of explicit roots")
+    if not re.search(r"⟨\s*`autoImplicit\s*,\s*false\s*⟩", code):
+        errs.append("lakefile.lean: missing ⟨`autoImplicit, false⟩")
+    if not re.search(r"⟨\s*`warningAsError\s*,\s*true\s*⟩", code):
+        errs.append("lakefile.lean: missing ⟨`warningAsError, true⟩")
     assigns = ROOTS_ASSIGN.findall(code)
     if len(assigns) != 1:
         errs.append(f"lakefile.lean: expected exactly 1 roots assignment, found {len(assigns)}")
@@ -236,6 +249,7 @@ def run(deny: list[re.Pattern]) -> list[str]:
 
     expected_mod_names = {m["module"] for m in modules}
     expected_mod_files = {m["path"] for m in modules}
+    seen_squares: set[str] = set()
 
     for sq_id, sq_entry in squares.items():
         dom = sq_id.split("-")[0]
@@ -253,6 +267,21 @@ def run(deny: list[re.Pattern]) -> list[str]:
             dom = sq_id.split("-")[0]
             if dom not in ALLOWED_DOMAINS:
                 failures.append(f"manifest.json: module {mod_entry['module']} includes disallowed domain square {sq_id}")
+            if sq_id in seen_squares:
+                failures.append(f"manifest.json: duplicate square {sq_id} across multiple modules")
+            seen_squares.add(sq_id)
+        full_p = ROOT / mod_path
+        if full_p.is_file():
+            raw = full_p.read_bytes()
+            sha = hashlib.sha256(raw).hexdigest()
+            if sha != mod_entry.get("sha256"):
+                failures.append(f"manifest.json: sha256 mismatch for {mod_path}")
+            line_cnt = len(raw.decode("utf-8").splitlines())
+            if line_cnt != mod_entry.get("lines"):
+                failures.append(f"manifest.json: line count mismatch for {mod_path} ({line_cnt} != {mod_entry.get('lines')})")
+
+    if seen_squares != set(squares.keys()):
+        failures.append(f"manifest.json: module square set ({len(seen_squares)}) != squares table ({len(squares)})")
 
     expected_files = PROJECT_FILES | expected_mod_files
     actual_files = set(repo_files())
@@ -287,6 +316,12 @@ def selftest() -> int:
         ("sorry", check_code("MapOfReality/Test.lean", "import Mathlib\ntheorem t : True := by sorry\n")),
         ("native_decide", check_code("MapOfReality/Test.lean", "import Mathlib\ntheorem t : 1 = 1 := by native_decide\n")),
         ("axiom", check_code("MapOfReality/Test.lean", "import Mathlib\naxiom bad : False\n")),
+        ("open-in axiom", check_code("MapOfReality/Test.lean", "import Mathlib\nopen Nat in axiom bad : False\n")),
+        ("noncomputable unsafe", check_code("MapOfReality/Test.lean", "import Mathlib\nnoncomputable unsafe def u : False := u\n")),
+        ("open-in partial", check_code("MapOfReality/Test.lean", "import Mathlib\nopen Nat in partial def p (n : Nat) : Nat := p n\n")),
+        ("attribute implemented_by", check_code("MapOfReality/Test.lean", "import Mathlib\nattribute [implemented_by impl] spec\n")),
+        ("opaque decl", check_code("MapOfReality/Test.lean", "import Mathlib\nopaque q : Nat\n")),
+        ("import Lean in lib", check_code("MapOfReality/Test.lean", "import Lean\n")),
         ("private import", check_code("MapOfReality/Test.lean", "import ExternalPrivate.Core\n")),
         ("deny pattern", check_text("MapOfReality/Test.lean", "-- SECRET_TOKEN\n", dummy_deny)),
         ("local path", check_text("MapOfReality/Test.lean", f"-- {dummy_path}\n", [])),
@@ -312,6 +347,9 @@ def main(argv: list[str]) -> int:
     if "--deny-file" in argv:
         idx = argv.index("--deny-file")
         df = Path(argv[idx + 1])
+        if not df.is_file():
+            print(f"FAIL: deny file not found: {df}", file=sys.stderr)
+            return 2
         for line in df.read_text(encoding="utf-8").splitlines():
             line = line.strip()
             if line and not line.startswith("#"):
