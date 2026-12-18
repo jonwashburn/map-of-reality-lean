@@ -1,0 +1,70 @@
+name: Verify Map of Reality Lean 4
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  airlock:
+    name: Airlock & Manifest Gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Airlock self-test
+        run: python3 scripts/airlock_lint.py --selftest
+      - name: Airlock full repository check
+        run: python3 scripts/airlock_lint.py
+
+  build-and-audit:
+    name: Cold Lean 4 Build & Axiom Audit (Shard ${{ matrix.shard }}/4)
+    needs: [airlock]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install elan & Lean toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Download precompiled Mathlib cache
+        run: |
+          lake exe cache get
+      - name: Build shard modules cleanly (-DautoImplicit=false -DwarningAsError=true)
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, sys
+          shard = int("${{ matrix.shard }}")
+          total = 4
+          manifest = json.load(open("manifest.json"))
+          ordered = sorted(manifest["modules"], key=lambda m: (-int(m.get("lines", 0)), m["module"]))
+          mods = [m["module"] for i, m in enumerate(ordered) if i % total == shard]
+          print(f"Building {len(mods)} modules in shard {shard}/{total}: {mods}")
+          if mods:
+              subprocess.run(["lake", "build", *mods], check=True)
+          PY
+      - name: Run Lean 4 Meta every-constant axiom audit on shard
+        run: python3 scripts/audit_axioms.py --shard ${{ matrix.shard }}/4
+
+  verify:
+    name: Verify All Gates
+    needs: [airlock, build-and-audit]
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "All airlock, cold Lean 4 build, and std3 axiom audit gates passed."

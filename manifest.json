@@ -1,0 +1,2416 @@
+{
+  "schema_version": 1,
+  "repository": "jonwashburn/map-of-reality-lean",
+  "toolchain": "leanprover/lean4:v4.27.0-rc1",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allowed_domains": [
+    "A",
+    "E",
+    "F",
+    "G",
+    "L",
+    "M",
+    "P",
+    "Q",
+    "S",
+    "T"
+  ],
+  "updated_utc": "2026-12-18T15:57:50Z",
+  "summary": {
+    "modules": 74,
+    "squares": 94,
+    "theorems": 6591,
+    "lines": 98405,
+    "by_domain": {
+      "A": 2,
+      "E": 11,
+      "F": 7,
+      "M": 8,
+      "P": 1,
+      "Q": 29,
+      "S": 8,
+      "T": 28
+    }
+  },
+  "modules": [
+    {
+      "module": "MapOfReality.Atoms.A0054",
+      "path": "MapOfReality/Atoms/A0054.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Atoms/A0054.lean",
+      "squares": [
+        "A-0054"
+      ],
+      "domains": [
+        "A"
+      ],
+      "sha256": "276c3679df885b5c6dc41881db3fa0786ea2576f07f5473c0276d14db87e5fe3",
+      "lines": 902,
+      "theorems": 59
+    },
+    {
+      "module": "MapOfReality.Atoms.A0102",
+      "path": "MapOfReality/Atoms/A0102.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Atoms/A0102.lean",
+      "squares": [
+        "A-0102"
+      ],
+      "domains": [
+        "A"
+      ],
+      "sha256": "b5da63a83e14809edd801d4d0a4f3cb631c38a7b9136e4e7ca48895179eeca01",
+      "lines": 2061,
+      "theorems": 145
+    },
+    {
+      "module": "MapOfReality.Bundles.E0018_E0043_E0088_E0111",
+      "path": "MapOfReality/Bundles/E0018_E0043_E0088_E0111.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0018_E0043_E0088_E0111.lean",
+      "squares": [
+        "E-0018",
+        "E-0043",
+        "E-0088",
+        "E-0111"
+      ],
+      "domains": [
+        "E"
+      ],
+      "sha256": "ce97460b8484480d221bc53cd5a26243dcffb3e0ad39e3e4d58fa704dc823d88",
+      "lines": 2999,
+      "theorems": 227
+    },
+    {
+      "module": "MapOfReality.Bundles.E0024_E0087_S0062_S0108_S0112",
+      "path": "MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "squares": [
+        "E-0024",
+        "E-0087",
+        "S-0062",
+        "S-0108",
+        "S-0112"
+      ],
+      "domains": [
+        "E",
+        "S"
+      ],
+      "sha256": "5a6a6cf237ac6b9153e72954125807553035f9f728cc95d09d5f1730ad45a2d3",
+      "lines": 3499,
+      "theorems": 190
+    },
+    {
+      "module": "MapOfReality.Bundles.Q0047_Q0053_Q0058_Q0059",
+      "path": "MapOfReality/Bundles/Q0047_Q0053_Q0058_Q0059.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0047_Q0053_Q0058_Q0059.lean",
+      "squares": [
+        "Q-0047",
+        "Q-0053",
+        "Q-0058",
+        "Q-0059"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "91154bd541c53e8e34082121f41e003c549d77b834bc158ea5baaa02718c7528",
+      "lines": 7594,
+      "theorems": 481
+    },
+    {
+      "module": "MapOfReality.Bundles.Q0070_Q0102_Q0164_Q0231",
+      "path": "MapOfReality/Bundles/Q0070_Q0102_Q0164_Q0231.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0070_Q0102_Q0164_Q0231.lean",
+      "squares": [
+        "Q-0070",
+        "Q-0102",
+        "Q-0164",
+        "Q-0231"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "e663b9f00b4a410572b38281de44727b19e426eec2f032cd339e7343f47004eb",
+      "lines": 4450,
+      "theorems": 229
+    },
+    {
+      "module": "MapOfReality.Bundles.Q0078_Q0080_Q0095_Q0169",
+      "path": "MapOfReality/Bundles/Q0078_Q0080_Q0095_Q0169.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0078_Q0080_Q0095_Q0169.lean",
+      "squares": [
+        "Q-0078",
+        "Q-0080",
+        "Q-0095",
+        "Q-0169"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "84d36b07e09071aa31ffe3ceb8c972ef4d96116987d89a251223e79cd881afce",
+      "lines": 2827,
+      "theorems": 180
+    },
+    {
+      "module": "MapOfReality.Bundles.T0005_T0058_T0060_T0061_T0063",
+      "path": "MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "squares": [
+        "T-0005",
+        "T-0058",
+        "T-0060",
+        "T-0061",
+        "T-0063"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "c6ae04f979f0ae6acf35131c58831e281c285b0d12d394867e8b0cbce01a6294",
+      "lines": 2798,
+      "theorems": 131
+    },
+    {
+      "module": "MapOfReality.CondensedMatter.M0003",
+      "path": "MapOfReality/CondensedMatter/M0003.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0003.lean",
+      "squares": [
+        "M-0003"
+      ],
+      "domains": [
+        "M"
+      ],
+      "sha256": "260a89a7288da9a83e481cf3a1ecf38a4c6f07ec18366d7ccfd4af5724a71765",
+      "lines": 3517,
+      "theorems": 155
+    },
+    {
+      "module": "MapOfReality.CondensedMatter.M0011",
+      "path": "MapOfReality/CondensedMatter/M0011.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0011.lean",
+      "squares": [
+        "M-0011"
+      ],
+      "domains": [
+        "M"
+      ],
+      "sha256": "c676bb00a40242912878406c5b0dd2f63f444027d50fc6dbc96a5ec52ca2eb34",
+      "lines": 383,
+      "theorems": 24
+    },
+    {
+      "module": "MapOfReality.CondensedMatter.M0051",
+      "path": "MapOfReality/CondensedMatter/M0051.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0051.lean",
+      "squares": [
+        "M-0051"
+      ],
+      "domains": [
+        "M"
+      ],
+      "sha256": "cb29edca2257a434a3b1db3cf9e9f62223046eb57a3b36dfa61e90a47c5efcc5",
+      "lines": 196,
+      "theorems": 20
+    },
+    {
+      "module": "MapOfReality.CondensedMatter.M0071",
+      "path": "MapOfReality/CondensedMatter/M0071.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0071.lean",
+      "squares": [
+        "M-0071"
+      ],
+      "domains": [
+        "M"
+      ],
+      "sha256": "f0c811d4d8b66c7fdc5c5e40455799a35a0496dc1f63a6297fe34f239a2aeaee",
+      "lines": 219,
+      "theorems": 18
+    },
+    {
+      "module": "MapOfReality.CondensedMatter.M0075",
+      "path": "MapOfReality/CondensedMatter/M0075.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0075.lean",
+      "squares": [
+        "M-0075"
+      ],
+      "domains": [
+        "M"
+      ],
+      "sha256": "74dacdead18ddcd2215740e96db4d3f7846d1773d60c462e5bcb4e45c1272218",
+      "lines": 1259,
+      "theorems": 71
+    },
+    {
+      "module": "MapOfReality.CondensedMatter.M0397",
+      "path": "MapOfReality/CondensedMatter/M0397.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0397.lean",
+      "squares": [
+        "M-0397"
+      ],
+      "domains": [
+        "M"
+      ],
+      "sha256": "38fefde7e28cc9d90b16e2083611d688845ee7c456c9c5d5e08d71c69105a265",
+      "lines": 6438,
+      "theorems": 518
+    },
+    {
+      "module": "MapOfReality.CondensedMatter.M0453",
+      "path": "MapOfReality/CondensedMatter/M0453.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0453.lean",
+      "squares": [
+        "M-0453"
+      ],
+      "domains": [
+        "M"
+      ],
+      "sha256": "709a205d38e5341dfd684ddf663a4602ca80e22e38047c5df87efb329fb066a5",
+      "lines": 2070,
+      "theorems": 159
+    },
+    {
+      "module": "MapOfReality.CondensedMatter.M0567",
+      "path": "MapOfReality/CondensedMatter/M0567.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0567.lean",
+      "squares": [
+        "M-0567"
+      ],
+      "domains": [
+        "M"
+      ],
+      "sha256": "26a711a5c9e806382968862e0d0bdab4a5de2617eff4d061f82971f03319872d",
+      "lines": 826,
+      "theorems": 71
+    },
+    {
+      "module": "MapOfReality.Fields.E0053",
+      "path": "MapOfReality/Fields/E0053.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Fields/E0053.lean",
+      "squares": [
+        "E-0053"
+      ],
+      "domains": [
+        "E"
+      ],
+      "sha256": "2e579c7c92d623cf2468db88acf4c3d218517e17d4e87541ee54b96d1fca5128",
+      "lines": 352,
+      "theorems": 18
+    },
+    {
+      "module": "MapOfReality.Fields.E0106",
+      "path": "MapOfReality/Fields/E0106.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Fields/E0106.lean",
+      "squares": [
+        "E-0106"
+      ],
+      "domains": [
+        "E"
+      ],
+      "sha256": "62728f72ace7093d1278f0cc445d6153f35066041ba926a0df4b29f5bd73da32",
+      "lines": 1329,
+      "theorems": 72
+    },
+    {
+      "module": "MapOfReality.Fields.E0112",
+      "path": "MapOfReality/Fields/E0112.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Fields/E0112.lean",
+      "squares": [
+        "E-0112"
+      ],
+      "domains": [
+        "E"
+      ],
+      "sha256": "54fbc4f0590e41d50735d09bf52b00aa0342900cc97a39152e32e7b9d30c2024",
+      "lines": 166,
+      "theorems": 11
+    },
+    {
+      "module": "MapOfReality.Fields.E0162",
+      "path": "MapOfReality/Fields/E0162.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Fields/E0162.lean",
+      "squares": [
+        "E-0162"
+      ],
+      "domains": [
+        "E"
+      ],
+      "sha256": "866e5cf50b7f0ba0a8316eb2ba07388e5cb5256d90fd9d687fe402eaf517e59e",
+      "lines": 1158,
+      "theorems": 92
+    },
+    {
+      "module": "MapOfReality.Fields.E0259",
+      "path": "MapOfReality/Fields/E0259.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Fields/E0259.lean",
+      "squares": [
+        "E-0259"
+      ],
+      "domains": [
+        "E"
+      ],
+      "sha256": "b0c519f9073ba3cb78d90faa9e3d33afbc813e43a2f905793bf6f1f847d82e0a",
+      "lines": 133,
+      "theorems": 8
+    },
+    {
+      "module": "MapOfReality.Foundations.F0055",
+      "path": "MapOfReality/Foundations/F0055.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0055.lean",
+      "squares": [
+        "F-0055"
+      ],
+      "domains": [
+        "F"
+      ],
+      "sha256": "4829d18de16911e43f758d5f4e311b528ce0c969c0f5b63a8857b55e078b417f",
+      "lines": 828,
+      "theorems": 39
+    },
+    {
+      "module": "MapOfReality.Foundations.F0089",
+      "path": "MapOfReality/Foundations/F0089.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0089.lean",
+      "squares": [
+        "F-0089"
+      ],
+      "domains": [
+        "F"
+      ],
+      "sha256": "c306aa0730d1a340891b476e13e7b49609d311de4b968f45d78cd1c48f5d314f",
+      "lines": 1003,
+      "theorems": 82
+    },
+    {
+      "module": "MapOfReality.Foundations.F0199",
+      "path": "MapOfReality/Foundations/F0199.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0199.lean",
+      "squares": [
+        "F-0199"
+      ],
+      "domains": [
+        "F"
+      ],
+      "sha256": "17bd045893fb04e65cd748e9841e708a2fd8cba713118b7f4ad7ae616ee7e08b",
+      "lines": 1187,
+      "theorems": 94
+    },
+    {
+      "module": "MapOfReality.Foundations.F0200",
+      "path": "MapOfReality/Foundations/F0200.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0200.lean",
+      "squares": [
+        "F-0200"
+      ],
+      "domains": [
+        "F"
+      ],
+      "sha256": "f7cda7f319711cd163f5e325d2d6ffde6ece93a6d92da59d5e5f6c15a6fe77a5",
+      "lines": 1667,
+      "theorems": 135
+    },
+    {
+      "module": "MapOfReality.Foundations.F0202",
+      "path": "MapOfReality/Foundations/F0202.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0202.lean",
+      "squares": [
+        "F-0202"
+      ],
+      "domains": [
+        "F"
+      ],
+      "sha256": "a3719df4586148a8519dd8430318387a32a05bd154098efa93e5ca7be3500fd5",
+      "lines": 1490,
+      "theorems": 123
+    },
+    {
+      "module": "MapOfReality.Foundations.F0228",
+      "path": "MapOfReality/Foundations/F0228.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0228.lean",
+      "squares": [
+        "F-0228"
+      ],
+      "domains": [
+        "F"
+      ],
+      "sha256": "af800072eb2951bcf0e77d2fe03db617e3294616909aaba541fbb07f0298b452",
+      "lines": 975,
+      "theorems": 66
+    },
+    {
+      "module": "MapOfReality.Foundations.F0239",
+      "path": "MapOfReality/Foundations/F0239.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0239.lean",
+      "squares": [
+        "F-0239"
+      ],
+      "domains": [
+        "F"
+      ],
+      "sha256": "b5c02744cecbb3051df2c2d073390e08dcf563588aaae85ce228fb56f18801e0",
+      "lines": 1212,
+      "theorems": 64
+    },
+    {
+      "module": "MapOfReality.Particles.P0008",
+      "path": "MapOfReality/Particles/P0008.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Particles/P0008.lean",
+      "squares": [
+        "P-0008"
+      ],
+      "domains": [
+        "P"
+      ],
+      "sha256": "af2b746dd1b30fd020be0c3013390a28e394a40ba6770a9268cf44d40d54a3ba",
+      "lines": 2547,
+      "theorems": 206
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0005",
+      "path": "MapOfReality/Quantum/Q0005.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0005.lean",
+      "squares": [
+        "Q-0005"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "164cbb60977b9f2aabf50249002112681ac64cc12aa1c4a4346c9e13418d103b",
+      "lines": 1101,
+      "theorems": 68
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0025",
+      "path": "MapOfReality/Quantum/Q0025.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0025.lean",
+      "squares": [
+        "Q-0025"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "01e0c396486e07aa90abbc6df6d4d99729c909be53fd238d6162fec16fce1453",
+      "lines": 186,
+      "theorems": 16
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0049",
+      "path": "MapOfReality/Quantum/Q0049.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0049.lean",
+      "squares": [
+        "Q-0049"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "b44097ccda84ba1c47e2e5d082961e0b654910dce1834d35e0d0a56911a44e3a",
+      "lines": 1875,
+      "theorems": 174
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0085",
+      "path": "MapOfReality/Quantum/Q0085.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0085.lean",
+      "squares": [
+        "Q-0085"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "fd503689d900c5c28afaa21f373ea6587c91700556222e764548e0d68e97dc99",
+      "lines": 3170,
+      "theorems": 245
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0097",
+      "path": "MapOfReality/Quantum/Q0097.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0097.lean",
+      "squares": [
+        "Q-0097"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "fd3e163a62fff1e0b99f4bb1df65391c8ef355da3202af066aecec67207beb6f",
+      "lines": 574,
+      "theorems": 51
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0098",
+      "path": "MapOfReality/Quantum/Q0098.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0098.lean",
+      "squares": [
+        "Q-0098"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "414af183c91928ba8662dcedd0cbf69223277095b27c7e0fb6f11340028d4bfc",
+      "lines": 166,
+      "theorems": 10
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0104",
+      "path": "MapOfReality/Quantum/Q0104.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0104.lean",
+      "squares": [
+        "Q-0104"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "4bbc6ddf754481ea256e31586e4bc5d68ea4f406826e9e20ac690758b9358181",
+      "lines": 366,
+      "theorems": 32
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0106",
+      "path": "MapOfReality/Quantum/Q0106.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0106.lean",
+      "squares": [
+        "Q-0106"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "4f7f44b7d62d105d10313e7253a2acb93f5391ee8c3b9b5cce93df049a9927a3",
+      "lines": 425,
+      "theorems": 45
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0112",
+      "path": "MapOfReality/Quantum/Q0112.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0112.lean",
+      "squares": [
+        "Q-0112"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "af3332619d488b835c08bcbe48f9b3707987bdd77400cded575cfe6cc7d7251c",
+      "lines": 2626,
+      "theorems": 200
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0124",
+      "path": "MapOfReality/Quantum/Q0124.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0124.lean",
+      "squares": [
+        "Q-0124"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "9bc4c33042a7a3ae767bdf47b1713f6b1bf3b5ad74e5e8e03e12c85dc7582295",
+      "lines": 3079,
+      "theorems": 117
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0135",
+      "path": "MapOfReality/Quantum/Q0135.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0135.lean",
+      "squares": [
+        "Q-0135"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "bbb6be7779bee326d8f803745d5b8f307c0884f34c54af963140156a6a295716",
+      "lines": 127,
+      "theorems": 5
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0136",
+      "path": "MapOfReality/Quantum/Q0136.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0136.lean",
+      "squares": [
+        "Q-0136"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "7724ab4a063dd2ae3b700b18b692dd71e9cc88372934d0555150fce57c7ffc86",
+      "lines": 184,
+      "theorems": 5
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0141",
+      "path": "MapOfReality/Quantum/Q0141.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0141.lean",
+      "squares": [
+        "Q-0141"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "503c98690fdc133f60970ee821728bb43e9efd38735291e36cd039e7b56dfcd0",
+      "lines": 1422,
+      "theorems": 148
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0145",
+      "path": "MapOfReality/Quantum/Q0145.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0145.lean",
+      "squares": [
+        "Q-0145"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "0615661fa2a6c94d0033ac0503ce1d93fbe47ed8cecf45e4eeba83ea966ed3ea",
+      "lines": 1511,
+      "theorems": 116
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0181",
+      "path": "MapOfReality/Quantum/Q0181.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0181.lean",
+      "squares": [
+        "Q-0181"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "21acda7bc1e9001ccbfbc4b22540852bd8214c5d7bbda208bcd3d3191f19ad17",
+      "lines": 522,
+      "theorems": 54
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0184",
+      "path": "MapOfReality/Quantum/Q0184.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0184.lean",
+      "squares": [
+        "Q-0184"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "6b5247e29f351efc4b220d78c2c033f5b5bb0484f2617ef4b2e36fb271bdd4ab",
+      "lines": 320,
+      "theorems": 31
+    },
+    {
+      "module": "MapOfReality.Quantum.Q0243",
+      "path": "MapOfReality/Quantum/Q0243.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0243.lean",
+      "squares": [
+        "Q-0243"
+      ],
+      "domains": [
+        "Q"
+      ],
+      "sha256": "2657a3cd0fb924b4351c83168de603f9ea13d210c20bf8e28b5cec692720ca00",
+      "lines": 256,
+      "theorems": 23
+    },
+    {
+      "module": "MapOfReality.Relativity.S0043",
+      "path": "MapOfReality/Relativity/S0043.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Relativity/S0043.lean",
+      "squares": [
+        "S-0043"
+      ],
+      "domains": [
+        "S"
+      ],
+      "sha256": "3c3a3990c2d0304966f49451772b7384b02b1782fe5fa3a75ed53df7dd8f06ac",
+      "lines": 1116,
+      "theorems": 75
+    },
+    {
+      "module": "MapOfReality.Relativity.S0044",
+      "path": "MapOfReality/Relativity/S0044.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Relativity/S0044.lean",
+      "squares": [
+        "S-0044"
+      ],
+      "domains": [
+        "S"
+      ],
+      "sha256": "39cbfb156e192f2035cb1014c3185c5c2c514579ea2820de5b41e96fd21f645b",
+      "lines": 89,
+      "theorems": 10
+    },
+    {
+      "module": "MapOfReality.Relativity.S0049",
+      "path": "MapOfReality/Relativity/S0049.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Relativity/S0049.lean",
+      "squares": [
+        "S-0049"
+      ],
+      "domains": [
+        "S"
+      ],
+      "sha256": "cb2c875e31b4fbcec3bae13081643ccbed60bd5c1e9820a8decb9f7c586a5d84",
+      "lines": 172,
+      "theorems": 14
+    },
+    {
+      "module": "MapOfReality.Relativity.S0053",
+      "path": "MapOfReality/Relativity/S0053.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Relativity/S0053.lean",
+      "squares": [
+        "S-0053"
+      ],
+      "domains": [
+        "S"
+      ],
+      "sha256": "827c8dd10c075ceed1511f4146076e2d73ac397f2e6b1c250d8c9fce128d5446",
+      "lines": 629,
+      "theorems": 32
+    },
+    {
+      "module": "MapOfReality.Relativity.S0080",
+      "path": "MapOfReality/Relativity/S0080.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Relativity/S0080.lean",
+      "squares": [
+        "S-0080"
+      ],
+      "domains": [
+        "S"
+      ],
+      "sha256": "09c313ada8fbe5cce9fb0927c82b2875c0c91bd5a025e3577aab4105ad0e7d29",
+      "lines": 133,
+      "theorems": 10
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0001",
+      "path": "MapOfReality/Thermodynamics/T0001.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0001.lean",
+      "squares": [
+        "T-0001"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "2d1e628a31676776dc381a765d711cf8b83bf3a4fba169638f9adbb296a9abbe",
+      "lines": 1147,
+      "theorems": 67
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0004",
+      "path": "MapOfReality/Thermodynamics/T0004.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0004.lean",
+      "squares": [
+        "T-0004"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "0efea1d985771a78a5d7b5de08cf6927896807e4ac4acc89061cef03d22959a0",
+      "lines": 789,
+      "theorems": 43
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0013",
+      "path": "MapOfReality/Thermodynamics/T0013.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0013.lean",
+      "squares": [
+        "T-0013"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "bb9c0301c1d22d005458f5fd9d273ec3fa71053b8add34ef02a6f6a8d12f3851",
+      "lines": 160,
+      "theorems": 14
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0017",
+      "path": "MapOfReality/Thermodynamics/T0017.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0017.lean",
+      "squares": [
+        "T-0017"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "9c8dcc03da002115cb5c34e3713eef9fe55842d2327fd9cf9e559a5fcd732578",
+      "lines": 130,
+      "theorems": 8
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0044",
+      "path": "MapOfReality/Thermodynamics/T0044.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0044.lean",
+      "squares": [
+        "T-0044"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "6180d464c0d2dc805542ff644c9870d9a6c113f6aeb524929d821bce215e1795",
+      "lines": 285,
+      "theorems": 16
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0084",
+      "path": "MapOfReality/Thermodynamics/T0084.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0084.lean",
+      "squares": [
+        "T-0084"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "58b590992b00116de082791b84b64707b16c9c87fe65db35ff180a828d0b838f",
+      "lines": 947,
+      "theorems": 54
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0095",
+      "path": "MapOfReality/Thermodynamics/T0095.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0095.lean",
+      "squares": [
+        "T-0095"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "5c464d912340f360f09288d3a2ecbdcef89482a836204a0de454b84de077d9ab",
+      "lines": 399,
+      "theorems": 17
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0101",
+      "path": "MapOfReality/Thermodynamics/T0101.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0101.lean",
+      "squares": [
+        "T-0101"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "68266e380a5e8b27401a6f2dc15212d977d4bf12b99299d72ea0fb06448ee639",
+      "lines": 1032,
+      "theorems": 85
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0111",
+      "path": "MapOfReality/Thermodynamics/T0111.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0111.lean",
+      "squares": [
+        "T-0111"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "164a1801693be8c5118bffea47289a4173370b6a3213ef6b0099b3424b585629",
+      "lines": 528,
+      "theorems": 42
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0116",
+      "path": "MapOfReality/Thermodynamics/T0116.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0116.lean",
+      "squares": [
+        "T-0116"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "f3f791b6bcd2c2ebbb247514e34f5f1fcd496e76142dc6f9330c73bb920fd8da",
+      "lines": 2658,
+      "theorems": 165
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0117",
+      "path": "MapOfReality/Thermodynamics/T0117.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0117.lean",
+      "squares": [
+        "T-0117"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "6be863008855ab6f8f8f700f350fbf4154cc6d653e8d89390d136bc5d076ca20",
+      "lines": 1626,
+      "theorems": 88
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0128",
+      "path": "MapOfReality/Thermodynamics/T0128.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0128.lean",
+      "squares": [
+        "T-0128"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "da2357d03e63a89916312ed0e7fc73499b73230e4fe5686925143ce5414a9cc8",
+      "lines": 235,
+      "theorems": 16
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0136",
+      "path": "MapOfReality/Thermodynamics/T0136.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0136.lean",
+      "squares": [
+        "T-0136"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "a17643be75f9c85f52e051eb6cd8ef7e524649a556f09beb84f90239347a31b2",
+      "lines": 1496,
+      "theorems": 88
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0157",
+      "path": "MapOfReality/Thermodynamics/T0157.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0157.lean",
+      "squares": [
+        "T-0157"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "74fed51bf5baeea1efbd64dd1eb136128df51220297e688336ab20cafae57dab",
+      "lines": 3382,
+      "theorems": 254
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0194",
+      "path": "MapOfReality/Thermodynamics/T0194.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0194.lean",
+      "squares": [
+        "T-0194"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "b88066c9129b819b428adbc6916adc1205981c71e60294097be68819624de2cb",
+      "lines": 1163,
+      "theorems": 57
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0206",
+      "path": "MapOfReality/Thermodynamics/T0206.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0206.lean",
+      "squares": [
+        "T-0206"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "a86a8ae45facada3dd9120c2cc82ddff6641239fd6fe2c40e1a5bd7771c817b6",
+      "lines": 2347,
+      "theorems": 130
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0225",
+      "path": "MapOfReality/Thermodynamics/T0225.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0225.lean",
+      "squares": [
+        "T-0225"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "1c46444d35ffea4def318a6066df5ecf598986075ddb0e99b1774b04b4fd206a",
+      "lines": 423,
+      "theorems": 38
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0231",
+      "path": "MapOfReality/Thermodynamics/T0231.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0231.lean",
+      "squares": [
+        "T-0231"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "e67940229d908b486d66f5f096f1a67560b5aacca943e779bca77b45476ac99c",
+      "lines": 387,
+      "theorems": 37
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0270",
+      "path": "MapOfReality/Thermodynamics/T0270.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0270.lean",
+      "squares": [
+        "T-0270"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "ff1514eaa028cf0ed4e9e33e3ac4ffec05e1ce9f9a7b0cb1ceb08a78190a74e6",
+      "lines": 230,
+      "theorems": 9
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0272",
+      "path": "MapOfReality/Thermodynamics/T0272.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0272.lean",
+      "squares": [
+        "T-0272"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "08b8a0d1e42e150a51c79078b968a37d4a994279ccd58da500018370b3ee070e",
+      "lines": 1390,
+      "theorems": 82
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0274",
+      "path": "MapOfReality/Thermodynamics/T0274.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0274.lean",
+      "squares": [
+        "T-0274"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "86541c77a02412c7730295ff82fefd992d2f38fbb0d6bb663e964fa4c0432d9f",
+      "lines": 493,
+      "theorems": 40
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0277",
+      "path": "MapOfReality/Thermodynamics/T0277.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0277.lean",
+      "squares": [
+        "T-0277"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "eb837f674ce515703419d5952b592f17caad85ddc9362c984b723c8aef7fc0b9",
+      "lines": 489,
+      "theorems": 34
+    },
+    {
+      "module": "MapOfReality.Thermodynamics.T0278",
+      "path": "MapOfReality/Thermodynamics/T0278.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0278.lean",
+      "squares": [
+        "T-0278"
+      ],
+      "domains": [
+        "T"
+      ],
+      "sha256": "8ddf392cee9e793d1819dd2ae434b488c976177a0caf7bfcae6a7373aba18d90",
+      "lines": 535,
+      "theorems": 38
+    }
+  ],
+  "squares": {
+    "A-0054": {
+      "id": "A-0054",
+      "domain": "A",
+      "domain_name": "Atoms",
+      "title": "Atomic term symbols",
+      "area": "Shell structure and coupling",
+      "module": "MapOfReality.Atoms.A0054",
+      "path": "MapOfReality/Atoms/A0054.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Atoms/A0054.lean",
+      "sha256": "276c3679df885b5c6dc41881db3fa0786ea2576f07f5473c0276d14db87e5fe3",
+      "theorems": 59,
+      "lines": 902,
+      "summary": "For every whole-number orbital quantum number L and every spin S, whole or half-whole, the (2L+1)(2S+1)-dimensional product of the orbital and spin multiplets splits uniquely into subspaces, one for each total J from |L-S| to L+S in unit steps. Each subspace has 2J+1 states and is spanned by the normalized lowering chain of a highest-weight vector that obeys the angular momentum ladder relations for J, with total..."
+    },
+    "A-0102": {
+      "id": "A-0102",
+      "domain": "A",
+      "domain_name": "Atoms",
+      "title": "Racah tensor algebra for atoms",
+      "area": "Shell structure and coupling",
+      "module": "MapOfReality.Atoms.A0102",
+      "path": "MapOfReality/Atoms/A0102.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Atoms/A0102.lean",
+      "sha256": "b5da63a83e14809edd801d4d0a4f3cb631c38a7b9136e4e7ca48895179eeca01",
+      "theorems": 145,
+      "lines": 2061,
+      "summary": "For all integer and half-integer angular momenta, with no added premises: Clebsch-Gordan coefficients are built in the Condon-Shortley convention by lowering highest-weight vectors and shown orthonormal and complete. A tensor operator is represented by its array of matrix elements between one pair of multiplets, covariant under the raising and lowering operators. Wigner-Eckart theorem: every such complex array is..."
+    },
+    "E-0018": {
+      "id": "E-0018",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Maxwell's displacement current",
+      "area": "Induction and Maxwell's equations",
+      "module": "MapOfReality.Bundles.E0018_E0043_E0088_E0111",
+      "path": "MapOfReality/Bundles/E0018_E0043_E0088_E0111.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0018_E0043_E0088_E0111.lean",
+      "sha256": "ce97460b8484480d221bc53cd5a26243dcffb3e0ad39e3e4d58fa704dc823d88",
+      "theorems": 227,
+      "lines": 2999,
+      "summary": "Proves from genuine Frechet derivatives on four-dimensional spacetime that the divergence of the curl vanishes for twice continuously differentiable fields, that the pre-Maxwell Ampere law forces zero current divergence and therefore contradicts charge conservation whenever charge density varies in time, and exhibits an explicit uniformly charging source with no pre-Maxwell magnetic field that satisfies all four..."
+    },
+    "E-0024": {
+      "id": "E-0024",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Gauge freedom of the potentials",
+      "area": "Potentials and gauges",
+      "module": "MapOfReality.Bundles.E0024_E0087_S0062_S0108_S0112",
+      "path": "MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "sha256": "5a6a6cf237ac6b9153e72954125807553035f9f728cc95d09d5f1730ad45a2d3",
+      "theorems": 190,
+      "lines": 3499,
+      "summary": "Derives electromagnetic potential gauge freedom in both three-plus-one and four-dimensional covariant formulations on R^4: proves from the symmetry of mixed second partial derivatives that for any differentiable scalar and vector potentials and any twice continuously differentiable gauge function chi, shifting the scalar potential by minus the time derivative of chi and the vector potential by the spatial..."
+    },
+    "E-0043": {
+      "id": "E-0043",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Gauge anomaly cancellation per generation",
+      "area": "Anomalies and topology",
+      "module": "MapOfReality.Bundles.E0018_E0043_E0088_E0111",
+      "path": "MapOfReality/Bundles/E0018_E0043_E0088_E0111.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0018_E0043_E0088_E0111.lean",
+      "sha256": "ce97460b8484480d221bc53cd5a26243dcffb3e0ad39e3e4d58fa704dc823d88",
+      "theorems": 227,
+      "lines": 2999,
+      "summary": "Computes all perturbative gauge and mixed gravitational anomaly coefficients and the weak doublet count for one generation of fifteen left-handed Weyl quarks and leptons as well as sixteen with a sterile right-handed neutrino, proving exact cancellation of the cubic colour, mixed colour-hypercharge, mixed weak-hypercharge, cubic hypercharge, and mixed gravitational-hypercharge anomalies together with an even..."
+    },
+    "E-0053": {
+      "id": "E-0053",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Earnshaw's theorem on stable equilibrium",
+      "area": "Electrostatics",
+      "module": "MapOfReality.Fields.E0053",
+      "path": "MapOfReality/Fields/E0053.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Fields/E0053.lean",
+      "sha256": "2e579c7c92d623cf2468db88acf4c3d218517e17d4e87541ee54b96d1fca5128",
+      "theorems": 18,
+      "lines": 352,
+      "summary": "Proves Earnshaw's theorem in full generality for any finite static arrangement of point charges in any three-dimensional real inner product space. From the three-dimensional inverse-square Coulomb force law and electrostatic potential energy, the proof establishes that the force is the negative gradient of the potential energy and is divergence-free away from source charges, derives the nonlinear superharmonic..."
+    },
+    "E-0087": {
+      "id": "E-0087",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Lorentz invariants of the field",
+      "area": "Relativistic electrodynamics",
+      "module": "MapOfReality.Bundles.E0024_E0087_S0062_S0108_S0112",
+      "path": "MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "sha256": "5a6a6cf237ac6b9153e72954125807553035f9f728cc95d09d5f1730ad45a2d3",
+      "theorems": 190,
+      "lines": 3499,
+      "summary": "Constructs the antisymmetric contravariant electromagnetic field tensor on 3+1 Minkowski spacetime together with the totally antisymmetric Levi-Civita symbol and Hodge dual tensor for any positive speed of light c, and proves the exact scalar contractions -(1/2) F_{mu nu} F^{mu nu} = (|E|^2 - c^2 |B|^2)/c^2 and -(1/4) F^{mu nu} (*F)_{mu nu} = (E . B)/c (together with the equivalent lowered-raised contraction and..."
+    },
+    "E-0088": {
+      "id": "E-0088",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Covariant form of Maxwell's equations",
+      "area": "Relativistic electrodynamics",
+      "module": "MapOfReality.Bundles.E0018_E0043_E0088_E0111",
+      "path": "MapOfReality/Bundles/E0018_E0043_E0088_E0111.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0018_E0043_E0088_E0111.lean",
+      "sha256": "ce97460b8484480d221bc53cd5a26243dcffb3e0ad39e3e4d58fa704dc823d88",
+      "theorems": 227,
+      "lines": 2999,
+      "summary": "Constructs the antisymmetric contravariant and metric-lowered covariant electromagnetic field strength tensors on four-dimensional Minkowski spacetime and the four-current from charge density and three-current. Proves exact bidirectional equivalence between the inhomogeneous tensor equation and the pair of Gauss's law and the Ampere-Maxwell law when permeability times permittivity times speed of light squared..."
+    },
+    "E-0106": {
+      "id": "E-0106",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Dirac magnetic moment with g = 2",
+      "area": "Quantum electrodynamics",
+      "module": "MapOfReality.Fields.E0106",
+      "path": "MapOfReality/Fields/E0106.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Fields/E0106.lean",
+      "sha256": "62728f72ace7093d1278f0cc445d6153f35066041ba926a0df4b29f5bd73da32",
+      "theorems": 72,
+      "lines": 1329,
+      "summary": "Starting from the minimally coupled Dirac equation for smooth wavefunctions on three-dimensional space, squaring the Hamiltonian or eliminating the lower two-component spinor yields the Pauli operator with the spin-field coupling determined entirely by the commutator of kinetic momenta and the Pauli matrix algebra. Because the angular momentum commutation relations uniquely fix the spin operator to half the Pauli..."
+    },
+    "E-0111": {
+      "id": "E-0111",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Colour factors of SU(3)",
+      "area": "Strong interaction",
+      "module": "MapOfReality.Bundles.E0018_E0043_E0088_E0111",
+      "path": "MapOfReality/Bundles/E0018_E0043_E0088_E0111.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0018_E0043_E0088_E0111.lean",
+      "sha256": "ce97460b8484480d221bc53cd5a26243dcffb3e0ad39e3e4d58fa704dc823d88",
+      "theorems": 227,
+      "lines": 2999,
+      "summary": "Constructs the eight explicit three-by-three Gell-Mann generators scaled by one half and proves directly that they are Hermitian, traceless, normalized with trace pairing one half times the Kronecker delta, linearly independent over the reals, and span the eight-dimensional real space of traceless Hermitian three-by-three matrices. Proves by direct matrix computation the SU(3) Fierz completeness identity and the..."
+    },
+    "E-0112": {
+      "id": "E-0112",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Hadrons as colour singlets",
+      "area": "Strong interaction",
+      "module": "MapOfReality.Fields.E0112",
+      "path": "MapOfReality/Fields/E0112.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Fields/E0112.lean",
+      "sha256": "54fbc4f0590e41d50735d09bf52b00aa0342900cc97a39152e32e7b9d30c2024",
+      "theorems": 11,
+      "lines": 166,
+      "summary": "Quark colour is taken in its standard sense: a quark carries a vector in the three-dimensional defining representation of SU(3) and an antiquark carries one in the conjugate representation. A colour singlet for n quarks and m antiquarks is represented by a nonzero SU(3)-invariant multilinear form with n slots of one kind and m slots of the conjugate kind, and the theorem proved is that such a singlet exists..."
+    },
+    "E-0162": {
+      "id": "E-0162",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Tracelessness and conformal invariance",
+      "area": "Relativistic electrodynamics",
+      "module": "MapOfReality.Fields.E0162",
+      "path": "MapOfReality/Fields/E0162.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Fields/E0162.lean",
+      "sha256": "866e5cf50b7f0ba0a8316eb2ba07388e5cb5256d90fd9d687fe402eaf517e59e",
+      "theorems": 92,
+      "lines": 1158,
+      "summary": "Establishes both parts of the statement in full generality directly from their mathematical definitions. For any dimension n, any nondegenerate metric g, and any field F, the trace of the electromagnetic energy-momentum tensor equals (n/4 - 1) times the field invariant F_{ab} F^{ab}, so it vanishes identically in four dimensions (and in Minkowski space matches energy density u, energy flux E x B, and stress..."
+    },
+    "E-0259": {
+      "id": "E-0259",
+      "domain": "E",
+      "domain_name": "Fields and forces",
+      "title": "Colour weight of a quark, four thirds",
+      "area": "Strong interaction",
+      "module": "MapOfReality.Fields.E0259",
+      "path": "MapOfReality/Fields/E0259.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Fields/E0259.lean",
+      "sha256": "b0c519f9073ba3cb78d90faa9e3d33afbc813e43a2f905793bf6f1f847d82e0a",
+      "theorems": 8,
+      "lines": 133,
+      "summary": "For any eight traceless 3 by 3 complex matrices T_a with trace(T_a T_b) equal to one half when a = b and zero otherwise, the sum over a of T_a T_a equals four thirds times the identity matrix. The proof shows that these eight matrices together with the identity form a basis of all 3 by 3 matrices, derives the resulting completeness relation, and contracts it; for a general normalisation w the same argument gives..."
+    },
+    "F-0055": {
+      "id": "F-0055",
+      "domain": "F",
+      "domain_name": "Foundations and mathematics",
+      "title": "Noether's theorem on symmetries and conservation",
+      "area": "Symmetry",
+      "module": "MapOfReality.Foundations.F0055",
+      "path": "MapOfReality/Foundations/F0055.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0055.lean",
+      "sha256": "4829d18de16911e43f758d5f4e311b528ce0c969c0f5b63a8857b55e078b417f",
+      "theorems": 39,
+      "lines": 828,
+      "summary": "Proves Noether's first theorem in full local generality for finite-order variational integrals on arbitrary finite-dimensional Euclidean spacetime and arbitrary real normed field target spaces: from local integral invariance (including quasi-symmetries up to a divergence term) over small closed balls under a smooth one-parameter family of spacetime and field transformations, it derives the Jacobian..."
+    },
+    "F-0089": {
+      "id": "F-0089",
+      "domain": "F",
+      "domain_name": "Foundations and mathematics",
+      "title": "Borromean rings linked without pairwise links",
+      "area": "Three dimensions",
+      "module": "MapOfReality.Foundations.F0089",
+      "path": "MapOfReality/Foundations/F0089.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0089.lean",
+      "sha256": "c306aa0730d1a340891b476e13e7b49609d311de4b968f45d78cd1c48f5d314f",
+      "theorems": 82,
+      "lines": 1003,
+      "summary": "Three explicit, pairwise-disjoint closed loops in three-dimensional Euclidean space are constructed as orthogonal 4-by-2 rectangles centered at the origin in the three coordinate planes (the rectangular Borromean rings), each parametrized as a continuous injection from the unit circle. Every pair of rings is shown to be unlinked directly in three-dimensional space by an explicit continuous ambient isotopy (a..."
+    },
+    "F-0199": {
+      "id": "F-0199",
+      "domain": "F",
+      "domain_name": "Foundations and mathematics",
+      "title": "No front leaves the cube; no two-wave packet outruns the wave in the ball",
+      "area": "The law of motion of the record",
+      "module": "MapOfReality.Foundations.F0199",
+      "path": "MapOfReality/Foundations/F0199.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0199.lean",
+      "sha256": "17bd045893fb04e65cd748e9841e708a2fd8cba713118b7f4ad7ae616ee7e08b",
+      "theorems": 94,
+      "lines": 1187,
+      "summary": "With a four-account record mapped to integer coordinates in half-edge units along the four alternate cube corners (1, 1, 1), (1, -1, -1), (-1, 1, -1), and (-1, -1, 1), each debit or credit posting changes every axis coordinate by half an edge, and each debit-and-credit move pair changes every axis coordinate by at most one edge (either staying fixed or stepping along one of the twelve face diagonals)..."
+    },
+    "F-0200": {
+      "id": "F-0200",
+      "domain": "F",
+      "domain_name": "Foundations and mathematics",
+      "title": "One frequency for a body on the 24 bonds, and a direction term that vanishes with its mass",
+      "area": "The law of motion of the record",
+      "module": "MapOfReality.Foundations.F0200",
+      "path": "MapOfReality/Foundations/F0200.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0200.lean",
+      "sha256": "f7cda7f319711cd163f5e325d2d6ffde6ece93a6d92da59d5e5f6c15a6fe77a5",
+      "theorems": 135,
+      "lines": 1667,
+      "summary": "For a body obeying the four-state law on the 24 bonds (two two-tick steps, sixteen one-tick half-diagonal steps, and six spatial cube edges) with bond-class weights 1, 1/2, and 1, the dispersion determinant for decaying plane waves collapses from a quartic to a quadratic polynomial in the hyperbolic cosine of the decay rate. For every mass above -3 and every spatial wave vector, this quadratic has a unique..."
+    },
+    "F-0202": {
+      "id": "F-0202",
+      "domain": "F",
+      "domain_name": "Foundations and mathematics",
+      "title": "A wave law on the 24 bonds with no direction term at second order",
+      "area": "The law of motion of the record",
+      "module": "MapOfReality.Foundations.F0202",
+      "path": "MapOfReality/Foundations/F0202.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0202.lean",
+      "sha256": "a3719df4586148a8519dd8430318387a32a05bd154098efa93e5ca7be3500fd5",
+      "theorems": 123,
+      "lines": 1490,
+      "summary": "For the equal-weight scalar wave law summed over the 24 lattice bonds (2 two-tick steps, 16 one-tick half-cube-diagonal steps, and 6 zero-tick cube-edge steps, each of squared length 4 in tick and half-cube-edge coordinates), every real or complex decaying plane wave solves the law exactly when its time factor satisfies the quadratic shell equation, yielding a unique nonnegative decay rate at every wave vector..."
+    },
+    "F-0228": {
+      "id": "F-0228",
+      "domain": "F",
+      "domain_name": "Foundations and mathematics",
+      "title": "The links' closing is kept for a body of one value at a place, if light is fed by the body's flow",
+      "area": "The law of motion of the record",
+      "module": "MapOfReality.Foundations.F0228",
+      "path": "MapOfReality/Foundations/F0228.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0228.lean",
+      "sha256": "af800072eb2951bcf0e77d2fe03db617e3294616909aaba541fbb07f0298b452",
+      "theorems": 66,
+      "lines": 975,
+      "summary": "For a single-valued complex field on any commutative group of places with a list of bonds, evolving by the gauge-covariant two-posting update rule with arbitrary real site holds, real bond weights, charge share, time links, and arbitrary spatial link histories, the discrete charge read changes at each posting by minus the sum of the outgoing bond flows. Consequently, the closing defect (the sum of the discrete..."
+    },
+    "F-0239": {
+      "id": "F-0239",
+      "domain": "F",
+      "domain_name": "Foundations and mathematics",
+      "title": "A step that does both jobs: it moves a body, feeds light, and keeps the links' closing",
+      "area": "The law of motion of the record",
+      "module": "MapOfReality.Foundations.F0239",
+      "path": "MapOfReality/Foundations/F0239.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0239.lean",
+      "sha256": "b5c02744cecbb3051df2c2d073390e08dcf563588aaae85ce228fb56f18801e0",
+      "theorems": 64,
+      "lines": 1212,
+      "summary": "An explicit coupled update step of a discrete body and a link field is constructed directly on any commutative group equipped with a duplicate-free symmetric list of bonds, and instantiated on the 24 unit quaternion bonds. The body evolves by an ordered sequence of paired two-place unitary hops turned by the bond links followed by a local time-link turn, conserving the count of every hopped pair and preserving..."
+    },
+    "M-0003": {
+      "id": "M-0003",
+      "domain": "M",
+      "domain_name": "Condensed matter",
+      "title": "The 32 crystallographic point groups",
+      "area": "Crystal structure",
+      "module": "MapOfReality.CondensedMatter.M0003",
+      "path": "MapOfReality/CondensedMatter/M0003.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0003.lean",
+      "sha256": "260a89a7288da9a83e481cf3a1ecf38a4c6f07ec18366d7ccfd4af5724a71765",
+      "theorems": 155,
+      "lines": 3517,
+      "summary": "A crystallographic point group is a group of rotations and reflections of three-dimensional space that carries some lattice of points onto itself. Every such group is finite, its rotation axes have order 1, 2, 3, 4 or 6 only, and after a real change of coordinates it coincides with exactly one of 32 groups given by explicit whole-number matrices, no two of which can be carried into each other in this way. The 32..."
+    },
+    "M-0011": {
+      "id": "M-0011",
+      "domain": "M",
+      "domain_name": "Condensed matter",
+      "title": "Bragg's law of crystal diffraction",
+      "area": "Diffraction",
+      "module": "MapOfReality.CondensedMatter.M0011",
+      "path": "MapOfReality/CondensedMatter/M0011.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0011.lean",
+      "sha256": "c676bb00a40242912878406c5b0dd2f63f444027d50fc6dbc96a5ec52ca2eb34",
+      "theorems": 24,
+      "lines": 383,
+      "summary": "Proves that any linear scattering response of a periodic medium is covariant under lattice translations, covering multi-atom bases, continuous periodic media, and multiple scattering beyond single-scattering approximations. Using linear independence of plane-wave characters, proves the Laue reciprocal-lattice condition for every outgoing component of a finite plane-wave superposition and establishes exact..."
+    },
+    "M-0051": {
+      "id": "M-0051",
+      "domain": "M",
+      "domain_name": "Condensed matter",
+      "title": "Edge and screw dislocations",
+      "area": "Defects and diffusion",
+      "module": "MapOfReality.CondensedMatter.M0051",
+      "path": "MapOfReality/CondensedMatter/M0051.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0051.lean",
+      "sha256": "cb29edca2257a434a3b1db3cf9e9f62223046eb57a3b36dfa61e90a47c5efcc5",
+      "theorems": 20,
+      "lines": 196,
+      "summary": "On a cubic lattice of integer sites joined by bonds carrying lattice vectors, the Burgers vector of a closed circuit is the sum of its bond vectors. Cutting the lattice along a half-plane and shifting one side by any lattice vector b leaves a nonzero closure failure solely along the straight line bounding the cut, equal to b on every plaquette threaded by that line and zero on all other plaquettes, so the cut..."
+    },
+    "M-0071": {
+      "id": "M-0071",
+      "domain": "M",
+      "domain_name": "Condensed matter",
+      "title": "Einstein model of lattice heat capacity",
+      "area": "Thermal properties of solids",
+      "module": "MapOfReality.CondensedMatter.M0071",
+      "path": "MapOfReality/CondensedMatter/M0071.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0071.lean",
+      "sha256": "f0c811d4d8b66c7fdc5c5e40455799a35a0496dc1f63a6297fe34f239a2aeaee",
+      "theorems": 18,
+      "lines": 219,
+      "summary": "For 3N independent modes, each with its own fixed ground energy and a common positive gap d, the heat capacity is defined as the temperature derivative of the canonical mean energy, where the mean runs over all occupation numbers with weights exp(-E/(kT)). For k > 0 and T > 0 it equals 3N k x^2 exp(-x) / (1 - exp(-x))^2 with x = d/(kT). As T tends to 0 from above, the heat capacity divided by 3N k x^2 exp(-x)..."
+    },
+    "M-0075": {
+      "id": "M-0075",
+      "domain": "M",
+      "domain_name": "Condensed matter",
+      "title": "Schottky anomaly in heat capacity",
+      "area": "Thermal properties of solids",
+      "module": "MapOfReality.CondensedMatter.M0075",
+      "path": "MapOfReality/CondensedMatter/M0075.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0075.lean",
+      "sha256": "74dacdead18ddcd2215740e96db4d3f7846d1773d60c462e5bcb4e45c1272218",
+      "theorems": 71,
+      "lines": 1259,
+      "summary": "For one or more non-interacting two-level magnetic ions or crystal defects with arbitrary positive energy gap and arbitrary level degeneracies, maximizing the Gibbs entropy at fixed mean energy uniquely determines the Boltzmann level populations and forces independent single-ion statistics across the crystal. From the thermodynamic relations for temperature and heat capacity, the mean energy and exact Schottky..."
+    },
+    "M-0397": {
+      "id": "M-0397",
+      "domain": "M",
+      "domain_name": "Condensed matter",
+      "title": "Exact solution of the Kitaev honeycomb model",
+      "area": "Quantum magnetism",
+      "module": "MapOfReality.CondensedMatter.M0397",
+      "path": "MapOfReality/CondensedMatter/M0397.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0397.lean",
+      "sha256": "38fefde7e28cc9d90b16e2083611d688845ee7c456c9c5d5e08d71c69105a265",
+      "theorems": 518,
+      "lines": 6438,
+      "summary": "Derives the exact solution of the Kitaev honeycomb spin model on finite tori together with its Majorana fermion excitations, static Z2 flux excitations, phase diagram, and Lieb flux-free ground state. Every six-spin hexagonal plaquette operator commutes with the Hamiltonian, commutes pairwise, and squares to the identity. Representing each spin by four Majorana operators with local parity constraint D = +1..."
+    },
+    "M-0453": {
+      "id": "M-0453",
+      "domain": "M",
+      "domain_name": "Condensed matter",
+      "title": "Cantor-set spectrum of the Fibonacci chain",
+      "area": "Amorphous solids and quasicrystals",
+      "module": "MapOfReality.CondensedMatter.M0453",
+      "path": "MapOfReality/CondensedMatter/M0453.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0453.lean",
+      "sha256": "709a205d38e5341dfd684ddf663a4602ca80e22e38047c5df87efb329fb066a5",
+      "theorems": 159,
+      "lines": 2070,
+      "summary": "For the nearest-neighbour tight-binding chain whose site energies take two distinct real values arranged along any two-sided Fibonacci sequence, with any nonzero real hopping, the energy spectrum is a Cantor set of zero Lebesgue measure: it is nonempty, compact, has no isolated points and is totally disconnected. The spectrum is the same for every sequence in the Fibonacci hull and equals the set of energies..."
+    },
+    "M-0567": {
+      "id": "M-0567",
+      "domain": "M",
+      "domain_name": "Condensed matter",
+      "title": "Hatano-Nelson chain and the non-Hermitian skin effect",
+      "area": "Topological matter",
+      "module": "MapOfReality.CondensedMatter.M0567",
+      "path": "MapOfReality/CondensedMatter/M0567.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/CondensedMatter/M0567.lean",
+      "sha256": "26a711a5c9e806382968862e0d0bdab4a5de2617eff4d061f82971f03319872d",
+      "theorems": 71,
+      "lines": 826,
+      "summary": "Take a chain of n sites with a uniform on-site level c, hopping strength a to the right and b to the left. With open ends and both hoppings positive, the levels are exactly the n distinct real numbers c + 2 sqrt(ab) cos(pi k/(n+1)), k = 1 to n, and every eigenstate is a multiple of a standing sine wave times a geometric factor that changes by sqrt(a/b) from each site to the next. So when the hoppings are unequal..."
+    },
+    "P-0008": {
+      "id": "P-0008",
+      "domain": "P",
+      "domain_name": "Particles and nuclei",
+      "title": "Parameter count of the quark mixing matrix",
+      "area": "Quark mixing",
+      "module": "MapOfReality.Particles.P0008",
+      "path": "MapOfReality/Particles/P0008.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Particles/P0008.lean",
+      "sha256": "af2b746dd1b30fd020be0c3013390a28e394a40ba6770a9268cf44d40d54a3ba",
+      "theorems": 206,
+      "lines": 2547,
+      "summary": "For three generations of quark mixing, any pair of 3x3 Hermitian matrices with pairwise distinct eigenvalues yields a unitary mixing matrix defined uniquely up to independent unit-phase redefinitions of its rows and columns, and every 3x3 unitary matrix arises this way. Every 3x3 unitary matrix is equivalent under rephasing to the canonical parametrization with three mixing angles in [0, pi/2] and one unit phase..."
+    },
+    "Q-0005": {
+      "id": "Q-0005",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Tensor product of composite systems",
+      "area": "States",
+      "module": "MapOfReality.Quantum.Q0005",
+      "path": "MapOfReality/Quantum/Q0005.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0005.lean",
+      "sha256": "164cbb60977b9f2aabf50249002112681ac64cc12aa1c4a4346c9e13418d103b",
+      "theorems": 68,
+      "lines": 1101,
+      "summary": "For any two complete complex inner product spaces U and V of arbitrary dimension (without finite-dimensionality or separability assumptions), if their bounded operators act on a complete complex inner product space H through unital, adjoint-preserving algebra homomorphisms that are injective, commute with each other, and leave no proper nonzero closed subspace invariant, then H is linearly isometrically..."
+    },
+    "Q-0025": {
+      "id": "Q-0025",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Two-path interference of amplitudes",
+      "area": "States",
+      "module": "MapOfReality.Quantum.Q0025",
+      "path": "MapOfReality/Quantum/Q0025.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0025.lean",
+      "sha256": "01e0c396486e07aa90abbc6df6d4d99729c909be53fd238d6162fec16fce1453",
+      "theorems": 16,
+      "lines": 186,
+      "summary": "Proved in full generality as pure mathematics. For any linear propagation D of two path inputs a and b into a complex inner product space, the arriving amplitude is the sum D(a,b) = D(a,0) + D(0,b), and the intensity is |D(a,b)|^2 = |D(a,0)|^2 + |D(0,b)|^2 + 2 Re<D(a,0), D(0,b)>. The sum of the two single-path intensities is correct exactly when the real cross term vanishes, and orthogonally marked paths show no..."
+    },
+    "Q-0047": {
+      "id": "Q-0047",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Coherent states of the oscillator",
+      "area": "Uncertainty",
+      "module": "MapOfReality.Bundles.Q0047_Q0053_Q0058_Q0059",
+      "path": "MapOfReality/Bundles/Q0047_Q0053_Q0058_Q0059.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0047_Q0053_Q0058_Q0059.lean",
+      "sha256": "91154bd541c53e8e34082121f41e003c549d77b834bc158ea5baaa02718c7528",
+      "theorems": 481,
+      "lines": 7594,
+      "summary": "Derives harmonic oscillator coherent states in both Fock sequence space and concrete square-integrable position space for arbitrary positive mass, angular frequency, and reduced Planck constant. Proves normalization, exact overlaps, annihilation-operator eigenstate status and uniqueness up to phase in Fock space, Poisson number statistics, resolution of the identity across all square-summable sequences, and exact..."
+    },
+    "Q-0049": {
+      "id": "Q-0049",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Orbital angular momentum is integer",
+      "area": "Spin",
+      "module": "MapOfReality.Quantum.Q0049",
+      "path": "MapOfReality/Quantum/Q0049.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0049.lean",
+      "sha256": "b44097ccda84ba1c47e2e5d082961e0b654910dce1834d35e0d0a56911a44e3a",
+      "theorems": 174,
+      "lines": 1875,
+      "summary": "For orbital angular momentum L = -i hbar (r x grad) acting on twice continuously differentiable complex wavefunctions in three-dimensional space, the components generate spatial rotations and obey the cyclic commutation relations [L_x, L_y] = i hbar L_z. Every nonzero twice continuously differentiable eigenfunction of L^2 on the unit sphere (for any complex eigenvalue) has eigenvalue hbar^2 l(l + 1) for a unique..."
+    },
+    "Q-0053": {
+      "id": "Q-0053",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Bloch sphere of qubit states",
+      "area": "Spin",
+      "module": "MapOfReality.Bundles.Q0047_Q0053_Q0058_Q0059",
+      "path": "MapOfReality/Bundles/Q0047_Q0053_Q0058_Q0059.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0047_Q0053_Q0058_Q0059.lean",
+      "sha256": "91154bd541c53e8e34082121f41e003c549d77b834bc158ea5baaa02718c7528",
+      "theorems": 481,
+      "lines": 7594,
+      "summary": "Derives the exact bijection between two-by-two positive semidefinite complex matrices of trace one and the closed unit ball in three-dimensional Euclidean space via the Pauli expansion. Proves that pure states, both as rank-one projectors and as projective rays of unit vectors modulo phase, correspond one-to-one with the unit sphere, while mixed states correspond one-to-one with the open interior ball and admit..."
+    },
+    "Q-0058": {
+      "id": "Q-0058",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Quantum harmonic oscillator spectrum",
+      "area": "Solvable systems",
+      "module": "MapOfReality.Bundles.Q0047_Q0053_Q0058_Q0059",
+      "path": "MapOfReality/Bundles/Q0047_Q0053_Q0058_Q0059.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0047_Q0053_Q0058_Q0059.lean",
+      "sha256": "91154bd541c53e8e34082121f41e003c549d77b834bc158ea5baaa02718c7528",
+      "theorems": 481,
+      "lines": 7594,
+      "summary": "Derives the physicists' Hermite polynomials via the Rodrigues formula and the normalized Hermite eigenfunctions in physical units for arbitrary positive mass, angular frequency, and reduced Planck constant. Proves their exact square-integrable orthonormality and completeness as a Hilbert basis of complex square-integrable functions on the real line (via Gaussian moments and uniqueness of characteristic..."
+    },
+    "Q-0059": {
+      "id": "Q-0059",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Ladder operators of the oscillator",
+      "area": "Solvable systems",
+      "module": "MapOfReality.Bundles.Q0047_Q0053_Q0058_Q0059",
+      "path": "MapOfReality/Bundles/Q0047_Q0053_Q0058_Q0059.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0047_Q0053_Q0058_Q0059.lean",
+      "sha256": "91154bd541c53e8e34082121f41e003c549d77b834bc158ea5baaa02718c7528",
+      "theorems": 481,
+      "lines": 7594,
+      "summary": "Derives the raising and lowering operator algebra on any complex inner product space with a common invariant domain and formal-adjoint pair satisfying the canonical commutation relation, proving positivity of the number operator, commutation shifts, forced nonnegative integer spectrum, orthonormal number states generated from any unit ground state with exact square-root ladder factors, nonexistence of nonzero..."
+    },
+    "Q-0070": {
+      "id": "Q-0070",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Transmission through a rectangular barrier",
+      "area": "Tunnelling",
+      "module": "MapOfReality.Bundles.Q0070_Q0102_Q0164_Q0231",
+      "path": "MapOfReality/Bundles/Q0070_Q0102_Q0164_Q0231.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0070_Q0102_Q0164_Q0231.lean",
+      "sha256": "e663b9f00b4a410572b38281de44727b19e426eec2f032cd339e7343f47004eb",
+      "theorems": 229,
+      "lines": 4450,
+      "summary": "Proved for all positive values of mass, reduced Planck constant, barrier height, barrier width, and incident energy. Establishes existence and uniqueness of continuously differentiable scattering solutions on the real line solving the one-dimensional stationary Schrodinger equation away from the two barrier edges with unit incident wave and reflected wave on the left and purely transmitted wave on the right..."
+    },
+    "Q-0078": {
+      "id": "Q-0078",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "No signalling through entanglement",
+      "area": "Nonlocality",
+      "module": "MapOfReality.Bundles.Q0078_Q0080_Q0095_Q0169",
+      "path": "MapOfReality/Bundles/Q0078_Q0080_Q0095_Q0169.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0078_Q0080_Q0095_Q0169.lean",
+      "sha256": "84d36b07e09071aa31ffe3ceb8c972ef4d96116987d89a251223e79cd881afce",
+      "theorems": 180,
+      "lines": 2827,
+      "summary": "Derives bipartite no-signalling in arbitrary finite dimensions for every bipartite state, proving in both directions that summing over any local resolution of the identity (in particular every local generalized measurement) leaves the partner's outcome statistics equal to those of the reduced density matrix, and likewise that every local trace-preserving Kraus channel and local quantum instrument preserves the..."
+    },
+    "Q-0080": {
+      "id": "Q-0080",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Ehrenfest theorem for expectation values",
+      "area": "Semiclassical limit",
+      "module": "MapOfReality.Bundles.Q0078_Q0080_Q0095_Q0169",
+      "path": "MapOfReality/Bundles/Q0078_Q0080_Q0095_Q0169.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0078_Q0080_Q0095_Q0169.lean",
+      "sha256": "84d36b07e09071aa31ffe3ceb8c972ef4d96116987d89a251223e79cd881afce",
+      "theorems": 180,
+      "lines": 2827,
+      "summary": "Derives the Ehrenfest equations for position and momentum expectation values both abstractly in any complex inner product space (deriving the Hamiltonian commutators from the canonical commutation relation) and concretely for regular solutions of the one-dimensional time-dependent Schrodinger equation via differentiation under the integral sign and integration by parts, with a normalized stationary Gaussian..."
+    },
+    "Q-0085": {
+      "id": "Q-0085",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Projective representations and half-integer spin",
+      "area": "States",
+      "module": "MapOfReality.Quantum.Q0085",
+      "path": "MapOfReality/Quantum/Q0085.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0085.lean",
+      "sha256": "fd503689d900c5c28afaa21f373ea6587c91700556222e764548e0d68e97dc99",
+      "theorems": 245,
+      "lines": 3170,
+      "summary": "In any complex inner product space, transition probabilities identify quantum states with rays up to nonzero complex scaling, and Wigner's theorem proves that every probability-preserving map of rays lifts to a linear or conjugate-linear isometry (unitary or antiunitary when surjective) unique up to a single constant phase. Composing symmetry transformations therefore yields projective representations governed by..."
+    },
+    "Q-0095": {
+      "id": "Q-0095",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Decoherence suppresses interference",
+      "area": "Measurement",
+      "module": "MapOfReality.Bundles.Q0078_Q0080_Q0095_Q0169",
+      "path": "MapOfReality/Bundles/Q0078_Q0080_Q0095_Q0169.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0078_Q0080_Q0095_Q0169.lean",
+      "sha256": "84d36b07e09071aa31ffe3ceb8c972ef4d96116987d89a251223e79cd881afce",
+      "theorems": 180,
+      "lines": 2827,
+      "summary": "Derives the exact reduced system density matrix after a unitary pointer-basis system-environment interaction for both mixed and pure environments, proving that diagonal populations remain unchanged while every off-diagonal element is multiplied by the environmental overlap factor with modulus at most one. In any complex inner product space, characterizes equality as collinear environmental records, proving strict..."
+    },
+    "Q-0097": {
+      "id": "Q-0097",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Wave-particle duality relation",
+      "area": "Measurement",
+      "module": "MapOfReality.Quantum.Q0097",
+      "path": "MapOfReality/Quantum/Q0097.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0097.lean",
+      "sha256": "fd3e163a62fff1e0b99f4bb1df65391c8ef355da3202af066aecec67207beb6f",
+      "theorems": 51,
+      "lines": 574,
+      "summary": "Derives the sharp wave-particle duality inequality D^2 + V^2 <= 1 for any normalized positive linear state on the two-by-two matrix algebra over an arbitrary star-ordered complex algebra (including bounded operators on any Hilbert space, pure or mixed states, and arbitrary unequal path weights). Interference visibility V is defined from the Michelson fringe contrast of a symmetric phase-scanned two-path..."
+    },
+    "Q-0098": {
+      "id": "Q-0098",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Born frequencies in repeated trials",
+      "area": "Measurement",
+      "module": "MapOfReality.Quantum.Q0098",
+      "path": "MapOfReality/Quantum/Q0098.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0098.lean",
+      "sha256": "414af183c91928ba8662dcedd0cbf69223277095b27c7e0fb6f11340028d4bfc",
+      "theorems": 10,
+      "lines": 166,
+      "summary": "Proved as pure mathematics for every unit state and every orthonormal basis indexed by a countable outcome set, which contains the eight-outcome register as a special case. There is exactly one probability measure on infinite outcome records whose chance for each finite record is the squared modulus of the product of the single-trial amplitudes, and it makes the trials independent with the Born distribution..."
+    },
+    "Q-0102": {
+      "id": "Q-0102",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Energy-time uncertainty relation",
+      "area": "Uncertainty",
+      "module": "MapOfReality.Bundles.Q0070_Q0102_Q0164_Q0231",
+      "path": "MapOfReality/Bundles/Q0070_Q0102_Q0164_Q0231.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0070_Q0102_Q0164_Q0231.lean",
+      "sha256": "e663b9f00b4a410572b38281de44727b19e426eec2f032cd339e7343f47004eb",
+      "theorems": 229,
+      "lines": 4450,
+      "summary": "Proved for an arbitrary complex inner product space without assuming finite dimension or completeness, for any positive reduced Planck constant, and for any differentiable solution of the time-dependent Schrodinger equation with unit initial norm under any operator symmetric along the trajectory (explicitly shown to cover every symmetric linear operator, bounded or unbounded, and every symmetric operator defined..."
+    },
+    "Q-0104": {
+      "id": "Q-0104",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Number-phase uncertainty of oscillators",
+      "area": "Uncertainty",
+      "module": "MapOfReality.Quantum.Q0104",
+      "path": "MapOfReality/Quantum/Q0104.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0104.lean",
+      "sha256": "4bbc6ddf754481ea256e31586e4bc5d68ea4f406826e9e20ac690758b9358181",
+      "theorems": 32,
+      "lines": 366,
+      "summary": "Proved as pure mathematics on the full counting space of square-summable complex sequences over the natural numbers, with no upper limit on the count. Number acts by multiplication by n, and the two shifts lower and raise the count. For every normalized state with finite number variance, the phase density (squared modulus of the Fourier series whose coefficients are the state amplitudes) is nonnegative with total..."
+    },
+    "Q-0106": {
+      "id": "Q-0106",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Squeezed states of an oscillator",
+      "area": "Uncertainty",
+      "module": "MapOfReality.Quantum.Q0106",
+      "path": "MapOfReality/Quantum/Q0106.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0106.lean",
+      "sha256": "4f7f44b7d62d105d10313e7253a2acb93f5391ee8c3b9b5cce93df049a9927a3",
+      "theorems": 45,
+      "lines": 425,
+      "summary": "Setting: one oscillator mode in units hbar = m = omega = 1, wave functions on the real line, X acting as multiplication by x and P as -i d/dx, and the noise of an observable A in a state psi defined as the squared norm of (A - <A>) psi, that is, its variance. Proved: the Gaussian ground state pi^(-1/4) exp(-x^2/2) is normalised, is annihilated by the lowering operator, has noise exactly 1/2 in both X and P (the..."
+    },
+    "Q-0112": {
+      "id": "Q-0112",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Isotropic oscillator degeneracy and SU(3)",
+      "area": "Solvable systems",
+      "module": "MapOfReality.Quantum.Q0112",
+      "path": "MapOfReality/Quantum/Q0112.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0112.lean",
+      "sha256": "af3332619d488b835c08bcbe48f9b3707987bdd77400cded575cfe6cc7d7251c",
+      "theorems": 200,
+      "lines": 2626,
+      "summary": "For positive real parameters hbar, m, and omega, the three-dimensional isotropic quantum harmonic oscillator Hamiltonian H = -(hbar^2 / (2m)) Delta + (m omega^2 / 2) r^2 on complex Schwartz space over R^3 satisfies H = hbar omega (N + 3/2), where N = sum_i E_{ii} is the trace of the nine differential symmetry operators E_{ij} = (1 / (2 kappa)) (kappa x_i - d_i)(kappa x_j + d_j) with kappa = m omega / hbar. These..."
+    },
+    "Q-0124": {
+      "id": "Q-0124",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Born approximation for scattering",
+      "area": "Scattering",
+      "module": "MapOfReality.Quantum.Q0124",
+      "path": "MapOfReality/Quantum/Q0124.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0124.lean",
+      "sha256": "9bc4c33042a7a3ae767bdf47b1713f6b1bf3b5ad74e5e8e03e12c85dc7582295",
+      "theorems": 117,
+      "lines": 3079,
+      "summary": "For any bounded, measurable three-dimensional potential of finite range and general kinetic constant \u0127\u00b2/(2m), every stationary scattering state of the time-independent Schr\u00f6dinger equation with an incoming plane wave and an outgoing spherical scattered wave is derived from first principles to obey the three-dimensional Lippmann-Schwinger integral equation with the outgoing Helmholtz Green function. Extracting the..."
+    },
+    "Q-0135": {
+      "id": "Q-0135",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Fermi-Dirac occupation of states",
+      "area": "Identical particles",
+      "module": "MapOfReality.Quantum.Q0135",
+      "path": "MapOfReality/Quantum/Q0135.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0135.lean",
+      "sha256": "bbb6be7779bee326d8f803745d5b8f307c0884f34c54af963140156a6a295716",
+      "theorems": 5,
+      "lines": 127,
+      "summary": "Complete derivation. A nonzero amplitude for n particles in one single-particle state that changes sign under every exchange of two of them exists exactly for n = 0 and n = 1, with one independent amplitude each, so the occupation is 0 or 1. For occupation n together with any finite nonempty set of surrounding configurations, with cost n(E - mu) plus an arbitrary surrounding cost, the grand potential (mean cost..."
+    },
+    "Q-0136": {
+      "id": "Q-0136",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Bose-Einstein occupation of states",
+      "area": "Identical particles",
+      "module": "MapOfReality.Quantum.Q0136",
+      "path": "MapOfReality/Quantum/Q0136.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0136.lean",
+      "sha256": "7724ab4a063dd2ae3b700b18b692dd71e9cc88372934d0555150fce57c7ffc86",
+      "theorems": 5,
+      "lines": 184,
+      "summary": "The proof establishes the statement completely. Microstates are pairs (n, i): n quanta in the single-particle state, each occupation number counted once, and i ranging over a finite nonempty set of states of everything else. The cost is n(E - mu) plus an arbitrary cost of i. Equilibrium at tau = kT and chemical potential mu is taken in its standard variational sense: the probability distribution that minimises..."
+    },
+    "Q-0141": {
+      "id": "Q-0141",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Creation and annihilation operator algebras",
+      "area": "Second quantization",
+      "module": "MapOfReality.Quantum.Q0141",
+      "path": "MapOfReality/Quantum/Q0141.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0141.lean",
+      "sha256": "503c98690fdc133f60970ee821728bb43e9efd38735291e36cd039e7b56dfcd0",
+      "theorems": 148,
+      "lines": 1422,
+      "summary": "On the algebraic bosonic and fermionic Fock spaces built over an arbitrary mode index set, creation operators act by symmetric or exterior multiplication with one-particle states and annihilation operators act as the corresponding derivation or interior contraction. From these constructions alone, without assuming equations of motion, ladder formulas, or occupation counters, the bosonic canonical commutation..."
+    },
+    "Q-0145": {
+      "id": "Q-0145",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Pauli equation as nonrelativistic limit",
+      "area": "Relativistic quantum",
+      "module": "MapOfReality.Quantum.Q0145",
+      "path": "MapOfReality/Quantum/Q0145.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0145.lean",
+      "sha256": "0615661fa2a6c94d0033ac0503ce1d93fbe47ed8cecf45e4eeba83ea966ed3ea",
+      "theorems": 116,
+      "lines": 1511,
+      "summary": "Starting from the time-dependent Dirac equation with minimal electromagnetic coupling for smooth four-component wave functions in arbitrary smooth scalar and vector potentials, factoring out the rest-energy phase yields an exact two-block reduction in which the upper two-component spinor fails the Pauli equation by a precise inverse-c-squared remainder acting on the velocity-scaled lower spinor. Expanding the..."
+    },
+    "Q-0164": {
+      "id": "Q-0164",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Quantum channels and Kraus operators",
+      "area": "Quantum information",
+      "module": "MapOfReality.Bundles.Q0070_Q0102_Q0164_Q0231",
+      "path": "MapOfReality/Bundles/Q0070_Q0102_Q0164_Q0231.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0070_Q0102_Q0164_Q0231.lean",
+      "sha256": "e663b9f00b4a410572b38281de44727b19e426eec2f032cd339e7343f47004eb",
+      "theorems": 229,
+      "lines": 4450,
+      "summary": "Proved in full generality for arbitrary finite-dimensional complex inner product spaces and complex-linear superoperators. Establishes the four-way equivalence between complete positivity across all finite ancilla dimensions, positivity of the Choi operator (with basis independence proved), existence of a Kraus representation with at most the product of input and output dimensions many operators, and Stinespring..."
+    },
+    "Q-0169": {
+      "id": "Q-0169",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Relaxation and dephasing times",
+      "area": "Open systems",
+      "module": "MapOfReality.Bundles.Q0078_Q0080_Q0095_Q0169",
+      "path": "MapOfReality/Bundles/Q0078_Q0080_Q0095_Q0169.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0078_Q0080_Q0095_Q0169.lean",
+      "sha256": "84d36b07e09071aa31ffe3ceb8c972ef4d96116987d89a251223e79cd881afce",
+      "theorems": 180,
+      "lines": 2827,
+      "summary": "Derives the exact population relaxation time T1 and coherence dephasing time T2 for a two-level system from the phase-covariant Markovian master equation (both existence and uniqueness of the closed-form solution), proves the identity 1/T2 = 1/(2*T1) + gamma_phi, and shows complete positivity of the time evolution is equivalent to gamma_phi >= 0 and hence T2 <= 2*T1. Independently derives the universal relaxation..."
+    },
+    "Q-0181": {
+      "id": "Q-0181",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Weak measurements and weak values",
+      "area": "Measurement",
+      "module": "MapOfReality.Quantum.Q0181",
+      "path": "MapOfReality/Quantum/Q0181.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0181.lean",
+      "sha256": "21acda7bc1e9001ccbfbc4b22540852bd8214c5d7bbda208bcd3d3191f19ad17",
+      "theorems": 54,
+      "lines": 522,
+      "summary": "Setting: a bounded self-adjoint operator A on a complex Hilbert space, a unit initial state psi and a unit final state phi with nonzero overlap. The system is coupled to a two-level pointer prepared in an equal superposition by the unitary that applies exp(i g A) on one pointer arm, and only runs in which the system is then found in phi are kept. Proved: the probability of keeping a run lies in (0, 1] for every..."
+    },
+    "Q-0184": {
+      "id": "Q-0184",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Quantum eraser of which-path information",
+      "area": "Measurement",
+      "module": "MapOfReality.Quantum.Q0184",
+      "path": "MapOfReality/Quantum/Q0184.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0184.lean",
+      "sha256": "6b5247e29f351efc4b220d78c2c033f5b5bb0484f2617ef4b2e36fb271bdd4ab",
+      "theorems": 31,
+      "lines": 320,
+      "summary": "Two paths carry orthonormal marker states in any complex inner product space; at a detection point the path amplitudes are a and b. Proved: (1) the unsorted intensity is |a|^2 + |b|^2 with no cross term, and reading the marker in the path basis gives |a|^2 and |b|^2; (2) the equal-weight sum and difference of the markers form a second orthonormal pair, and each of them reads either path with weight one half, so..."
+    },
+    "Q-0231": {
+      "id": "Q-0231",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Quantum error correction conditions",
+      "area": "Quantum information",
+      "module": "MapOfReality.Bundles.Q0070_Q0102_Q0164_Q0231",
+      "path": "MapOfReality/Bundles/Q0070_Q0102_Q0164_Q0231.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/Q0070_Q0102_Q0164_Q0231.lean",
+      "sha256": "e663b9f00b4a410572b38281de44727b19e426eec2f032cd339e7343f47004eb",
+      "theorems": 229,
+      "lines": 4450,
+      "summary": "Proved in full generality for an arbitrary finite-dimensional complex inner product space, an arbitrary nontrivial code subspace with its orthogonal projection, and an arbitrary finite family of error operators without assuming the error channel is trace-preserving. Proves necessity and sufficiency between existence of a completely positive trace-preserving recovery map restoring every code-supported operator up..."
+    },
+    "Q-0243": {
+      "id": "Q-0243",
+      "domain": "Q",
+      "domain_name": "Quantum mechanics",
+      "title": "Objectivity from redundant records",
+      "area": "Measurement",
+      "module": "MapOfReality.Quantum.Q0243",
+      "path": "MapOfReality/Quantum/Q0243.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Quantum/Q0243.lean",
+      "sha256": "2657a3cd0fb924b4351c83168de603f9ea13d210c20bf8e28b5cec692720ca00",
+      "theorems": 23,
+      "lines": 256,
+      "summary": "Finite model. A system has complex amplitudes over finitely many configurations, a pointer value that is a function of the configuration, and finitely many environment fragments that all start blank. A reversible, weight-preserving copy interaction (for each fragment, swap its blank symbol with an invertible tag of the pointer value, controlled by the system configuration) is shown to turn the product starting..."
+    },
+    "S-0043": {
+      "id": "S-0043",
+      "domain": "S",
+      "domain_name": "Space, time and relativity",
+      "title": "Relativistic momentum of a moving body",
+      "area": "Relativistic dynamics",
+      "module": "MapOfReality.Relativity.S0043",
+      "path": "MapOfReality/Relativity/S0043.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Relativity/S0043.lean",
+      "sha256": "3c3a3990c2d0304966f49451772b7384b02b1782fe5fa3a75ed53df7dd8f06ac",
+      "theorems": 75,
+      "lines": 1116,
+      "summary": "In three-dimensional Euclidean space with limiting speed c > 0 and orthochronous Lorentz frame transformations preserving the spacetime interval c^2 t^2 - |x|^2, an arbitrary velocity-dependent momentum vector P(v) is covariant under proper spatial rotations and conserved in all symmetric elastic collisions of two identical bodies viewed from every inertial frame if and only if there exists a constant m (unique..."
+    },
+    "S-0044": {
+      "id": "S-0044",
+      "domain": "S",
+      "domain_name": "Space, time and relativity",
+      "title": "Recognition cost of a boost",
+      "area": "Relativistic dynamics",
+      "module": "MapOfReality.Relativity.S0044",
+      "path": "MapOfReality/Relativity/S0044.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Relativity/S0044.lean",
+      "sha256": "39cbfb156e192f2035cb1014c3185c5c2c514579ea2820de5b41e96fd21f645b",
+      "theorems": 10,
+      "lines": 89,
+      "summary": "The recognition cost of a positive ratio x is the function J(x) = (x + 1/x)/2 - 1. For light travelling along the axis of a boost with rapidity \u03b7, the frequency measured at rest divided by the frequency measured by the boosted observer is e^\u03b7; this follows from the Minkowski product of the light's null wave vector with each observer's unit velocity four-vector. Substituting gives J(e^\u03b7) = cosh \u03b7 - 1. The Lorentz..."
+    },
+    "S-0049": {
+      "id": "S-0049",
+      "domain": "S",
+      "domain_name": "Space, time and relativity",
+      "title": "Aberration of light",
+      "area": "Moving sources",
+      "module": "MapOfReality.Relativity.S0049",
+      "path": "MapOfReality/Relativity/S0049.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Relativity/S0049.lean",
+      "sha256": "cb2c875e31b4fbcec3bae13081643ccbed60bd5c1e9820a8decb9f7c586a5d84",
+      "theorems": 14,
+      "lines": 172,
+      "summary": "The setting is flat spacetime with any number of space dimensions, with speeds measured as fractions of the speed of light. An observer moving with speed b along a unit direction is given its unit timelike four-velocity and spatial axes that are proved orthonormal for the Minkowski product, and incoming light is a future-pointing null vector, which is proved equivalent to a positive frequency together with a unit..."
+    },
+    "S-0053": {
+      "id": "S-0053",
+      "domain": "S",
+      "domain_name": "Space, time and relativity",
+      "title": "Action and reaction",
+      "area": "Mechanics",
+      "module": "MapOfReality.Relativity.S0053",
+      "path": "MapOfReality/Relativity/S0053.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Relativity/S0053.lean",
+      "sha256": "827c8dd10c075ceed1511f4146076e2d73ac397f2e6b1c250d8c9fce128d5446",
+      "theorems": 32,
+      "lines": 629,
+      "summary": "For two interacting bodies whose summed momentum is conserved near an instant, defining force as the rate of change of momentum implies that the force on the second body exists and equals minus the force on the first, and conversely opposite forces on an open interval preserve summed momentum. For continuously differentiable state-dependent two-body force laws on a complete normed space, local existence of..."
+    },
+    "S-0062": {
+      "id": "S-0062",
+      "domain": "S",
+      "domain_name": "Space, time and relativity",
+      "title": "Simple harmonic oscillator motion",
+      "area": "Mechanics",
+      "module": "MapOfReality.Bundles.E0024_E0087_S0062_S0108_S0112",
+      "path": "MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "sha256": "5a6a6cf237ac6b9153e72954125807553035f9f728cc95d09d5f1730ad45a2d3",
+      "theorems": 190,
+      "lines": 3499,
+      "summary": "Proves completely for positive mass m and positive spring constant k that every twice-differentiable solution of m x'' + k x = 0 takes the exact sinusoidal form x(t) = x(0) cos(omega t) + (x'(0)/omega) sin(omega t) = A cos(omega t - phi) with angular frequency omega = sqrt(k/m), establishes existence and uniqueness for arbitrary initial conditions, proves conservation of mechanical energy and the phase-space..."
+    },
+    "S-0080": {
+      "id": "S-0080",
+      "domain": "S",
+      "domain_name": "Space, time and relativity",
+      "title": "Phase invariance and the wave four-vector",
+      "area": "Lorentz transformations",
+      "module": "MapOfReality.Relativity.S0080",
+      "path": "MapOfReality/Relativity/S0080.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Relativity/S0080.lean",
+      "sha256": "09c313ada8fbe5cce9fb0927c82b2875c0c91bd5a025e3577aab4105ad0e7d29",
+      "theorems": 10,
+      "lines": 133,
+      "summary": "The phase factor of a plane wave is modelled as a continuous complex function f of unit modulus on spacetime whose phase advance under a displacement is the same at every event, that is f(x + y) f(0) = f(x) f(y). It is proved that every such function equals exp(i (a + <k, x>)) for a unique vector k = (omega/c, wave vector), where <k, x> is the Minkowski pairing, equal to omega t minus the wave vector dotted with..."
+    },
+    "S-0108": {
+      "id": "S-0108",
+      "domain": "S",
+      "domain_name": "Space, time and relativity",
+      "title": "Poisson brackets and canonical transformations",
+      "area": "Mechanics",
+      "module": "MapOfReality.Bundles.E0024_E0087_S0062_S0108_S0112",
+      "path": "MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "sha256": "5a6a6cf237ac6b9153e72954125807553035f9f728cc95d09d5f1730ad45a2d3",
+      "theorems": 190,
+      "lines": 3499,
+      "summary": "Derives the symplectic and Poisson structure of 2n-dimensional phase space for arbitrary finite degrees of freedom with canonical symplectic matrix J = [[0, I], [-I, 0]]: proves the coordinate form, bilinearity, skew-symmetry, Leibniz rule, and Jacobi identity (for twice continuously differentiable observables) of the Poisson bracket, establishes the fundamental canonical brackets among coordinates and momenta..."
+    },
+    "S-0112": {
+      "id": "S-0112",
+      "domain": "S",
+      "domain_name": "Space, time and relativity",
+      "title": "Damped driven oscillator and resonance",
+      "area": "Mechanics",
+      "module": "MapOfReality.Bundles.E0024_E0087_S0062_S0108_S0112",
+      "path": "MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/E0024_E0087_S0062_S0108_S0112.lean",
+      "sha256": "5a6a6cf237ac6b9153e72954125807553035f9f728cc95d09d5f1730ad45a2d3",
+      "theorems": 190,
+      "lines": 3499,
+      "summary": "Derives the complete response of the damped driven harmonic oscillator x'' + 2 gamma x' + omega_0^2 x = f_0 cos(omega t) for positive damping and positive driving frequency: proves the steady-state solution A(omega) cos(omega t - delta) with exact amplitude f_0 / sqrt((omega_0^2 - omega^2)^2 + 4 gamma^2 omega^2) and phase lag delta in (0, pi), classifies every homogeneous transient in closed form across the..."
+    },
+    "T-0001": {
+      "id": "T-0001",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Zeroth law and temperature",
+      "area": "Laws of thermodynamics",
+      "module": "MapOfReality.Thermodynamics.T0001",
+      "path": "MapOfReality/Thermodynamics/T0001.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0001.lean",
+      "sha256": "2d1e628a31676776dc381a765d711cf8b83bf3a4fba169638f9adbb296a9abbe",
+      "theorems": 67,
+      "lines": 1147,
+      "summary": "For arbitrary bodies with measurable real energy functions (discrete or continuous, on finite or infinite state spaces), defining thermal equilibrium by maximum statistical entropy at fixed total energy under additive energy exchange derives both the zeroth law and temperature as an intrinsic state variable. Without assuming the exponential distribution or differentiability of entropy in advance, any interior..."
+    },
+    "T-0004": {
+      "id": "T-0004",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Clausius statement of the second law",
+      "area": "Laws of thermodynamics",
+      "module": "MapOfReality.Thermodynamics.T0004",
+      "path": "MapOfReality/Thermodynamics/T0004.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0004.lean",
+      "sha256": "0efea1d985771a78a5d7b5de08cf6927896807e4ac4acc89061cef03d22959a0",
+      "theorems": 43,
+      "lines": 789,
+      "summary": "For any two finite systems with arbitrary real energy spectra starting independently in canonical Gibbs thermal states at temperatures T_1 < T_2, any energy-conserving, phase-space-volume-preserving (doubly stochastic) interaction yields nonnegative mean heat transfer into the colder body and nonpositive mean energy change in the hotter body, strictly whenever temperatures differ and an allowed transition..."
+    },
+    "T-0005": {
+      "id": "T-0005",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Kelvin-Planck statement of the second law",
+      "area": "Laws of thermodynamics",
+      "module": "MapOfReality.Bundles.T0005_T0058_T0060_T0061_T0063",
+      "path": "MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "sha256": "c6ae04f979f0ae6acf35131c58831e281c285b0d12d394867e8b0cbce01a6294",
+      "theorems": 131,
+      "lines": 2798,
+      "summary": "Derives the Kelvin-Planck statement from both macroscopic thermodynamics and microscopic dynamics without circularity. For any cyclic process interacting with finitely many thermal reservoirs under the first and second laws, the Clausius inequality holds, and with a single reservoir at positive temperature the work output equals the absorbed heat, is nonpositive, and vanishes if and only if total universe entropy..."
+    },
+    "T-0013": {
+      "id": "T-0013",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Microstates and macrostates",
+      "area": "Statistical foundations",
+      "module": "MapOfReality.Thermodynamics.T0013",
+      "path": "MapOfReality/Thermodynamics/T0013.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0013.lean",
+      "sha256": "bb9c0301c1d22d005458f5fd9d273ec3fa71053b8add34ef02a6f6a8d12f3851",
+      "theorems": 14,
+      "lines": 160,
+      "summary": "For a finite set of microstates and any map assigning each microstate its macrostate, the number of microstates compatible with a macrostate is the size of its preimage. Proved: that number is zero exactly when no microstate is compatible; the numbers add over any set of macrostates and sum to the total number of microstates; merging macrostates adds their numbers; under equal weight per microstate, a..."
+    },
+    "T-0017": {
+      "id": "T-0017",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Temperature, pressure and chemical potential from entropy",
+      "area": "Statistical foundations",
+      "module": "MapOfReality.Thermodynamics.T0017",
+      "path": "MapOfReality/Thermodynamics/T0017.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0017.lean",
+      "sha256": "9c8dcc03da002115cb5c34e3713eef9fe55842d2327fd9cf9e559a5fcd732578",
+      "theorems": 8,
+      "lines": 130,
+      "summary": "For any entropy function of energy, volume and particle number that is differentiable at a given state, the temperature T, the pressure p and the chemical potential mu are shown to be fixed by its partial derivatives: the derivative with respect to energy equals 1/T, the derivative with respect to volume equals p/T, and the derivative with respect to particle number equals minus mu/T. This is proved for three..."
+    },
+    "T-0044": {
+      "id": "T-0044",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Heat capacity difference C_p \u2212 C_V",
+      "area": "Thermodynamic relations",
+      "module": "MapOfReality.Thermodynamics.T0044",
+      "path": "MapOfReality/Thermodynamics/T0044.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0044.lean",
+      "sha256": "6180d464c0d2dc805542ff644c9870d9a6c113f6aeb524929d821bce215e1795",
+      "theorems": 16,
+      "lines": 285,
+      "summary": "For any twice-differentiable internal energy function U(S, V) with temperature T = dU/dS, pressure p = -dU/dV, and reversible heat dQ = dU + p dV, proves Maxwell symmetry of mixed second derivatives, proves that U_SS != 0 and det(Hess U) != 0 are necessary and sufficient for isochoric, isobaric, and isothermal processes to exist at any state with V != 0, proves nonzero isothermal compressibility kappa_T, and..."
+    },
+    "T-0058": {
+      "id": "T-0058",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Refrigerator and heat-pump limits",
+      "area": "Heat engines",
+      "module": "MapOfReality.Bundles.T0005_T0058_T0060_T0061_T0063",
+      "path": "MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "sha256": "c6ae04f979f0ae6acf35131c58831e281c285b0d12d394867e8b0cbce01a6294",
+      "theorems": 131,
+      "lines": 2798,
+      "summary": "Derives the exact maximum coefficients of performance for refrigerators and heat pumps operating between two reservoirs with cold temperature strictly below hot temperature. Under the first and second laws with positive work input and cold heat extraction, the refrigerator coefficient of performance is bounded above by the ratio of cold temperature to temperature difference and the heat-pump coefficient of..."
+    },
+    "T-0060": {
+      "id": "T-0060",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Latent heat as entropy jump",
+      "area": "Phases and coexistence",
+      "module": "MapOfReality.Bundles.T0005_T0058_T0060_T0061_T0063",
+      "path": "MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "sha256": "c6ae04f979f0ae6acf35131c58831e281c285b0d12d394867e8b0cbce01a6294",
+      "theorems": 131,
+      "lines": 2798,
+      "summary": "Derives latent heat as temperature times the entropy discontinuity at a first-order phase transition from first principles. Starting from the internal energy differential in entropy and volume, the Gibbs free-energy differential is derived via Legendre transformation so that entropy is minus the temperature derivative and volume is the pressure derivative of Gibbs free energy. From the first and second laws at..."
+    },
+    "T-0061": {
+      "id": "T-0061",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Triple point of three phases",
+      "area": "Phases and coexistence",
+      "module": "MapOfReality.Bundles.T0005_T0058_T0060_T0061_T0063",
+      "path": "MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "sha256": "c6ae04f979f0ae6acf35131c58831e281c285b0d12d394867e8b0cbce01a6294",
+      "theorems": 131,
+      "lines": 2798,
+      "summary": "Derives local isolation and stability of a three-phase triple point in the temperature-pressure plane when entropy and volume jumps are not proportional. Modeling coexistence by equality of three strictly differentiable phase Gibbs free energies, the Jacobian determinant of the two difference equations equals the cross determinant of the entropy and volume jumps, which is nonzero if and only if the entropy-jump..."
+    },
+    "T-0063": {
+      "id": "T-0063",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Ehrenfest classification of transitions",
+      "area": "Phases and coexistence",
+      "module": "MapOfReality.Bundles.T0005_T0058_T0060_T0061_T0063",
+      "path": "MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Bundles/T0005_T0058_T0060_T0061_T0063.lean",
+      "sha256": "c6ae04f979f0ae6acf35131c58831e281c285b0d12d394867e8b0cbce01a6294",
+      "theorems": 131,
+      "lines": 2798,
+      "summary": "Derives the Ehrenfest classification of phase transitions by the lowest order at which a derivative of the Gibbs free energy jumps across coexistence. For smooth phase free-energy branches, the transition order is uniquely defined as the smallest derivative order at which the difference of the two branch derivatives is nonzero, equivalently where all lower-order free-energy derivative jumps vanish and the order-n..."
+    },
+    "T-0084": {
+      "id": "T-0084",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Mayer cluster expansion of gases",
+      "area": "Real gases",
+      "module": "MapOfReality.Thermodynamics.T0084",
+      "path": "MapOfReality/Thermodynamics/T0084.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0084.lean",
+      "sha256": "58b590992b00116de082791b84b64707b16c9c87fe65db35ff180a828d0b838f",
+      "theorems": 54,
+      "lines": 947,
+      "summary": "Proves the Mayer cluster expansion for a classical gas of identical particles. Setting: any one-particle space with a finite measure of total mass V; measurable interaction energies, each depending only on the positions of its own particles, symmetric under relabelling, and stable with constant B (the total energy of any n particles is at least -B n). Results: (1) the Boltzmann weight equals the sum over graphs..."
+    },
+    "T-0095": {
+      "id": "T-0095",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "No solid-liquid critical point",
+      "area": "Phases and coexistence",
+      "module": "MapOfReality.Thermodynamics.T0095",
+      "path": "MapOfReality/Thermodynamics/T0095.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0095.lean",
+      "sha256": "5c464d912340f360f09288d3a2ecbdcef89482a836204a0de454b84de077d9ab",
+      "theorems": 17,
+      "lines": 399,
+      "summary": "Proves in full generality why a coexistence line between phases of different symmetry cannot end at a critical point. Pure point-set topology shows that no coexistence curve whose complement in a neighborhood of an endpoint is connected and joins two distinct symmetry values can contain all symmetry-change points in that neighborhood. For any family of real-analytic symmetry transformations on a normed state..."
+    },
+    "T-0101": {
+      "id": "T-0101",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Mean-field critical exponents",
+      "area": "Order and symmetry breaking",
+      "module": "MapOfReality.Thermodynamics.T0101",
+      "path": "MapOfReality/Thermodynamics/T0101.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0101.lean",
+      "sha256": "68266e380a5e8b27401a6f2dc15212d977d4bf12b99299d72ea0fb06448ee639",
+      "theorems": 85,
+      "lines": 1032,
+      "summary": "Derived: The mean-field magnet is N two-valued sites, every pair coupled alike with strength J/N, in a field H at temperature T (units with Boltzmann's constant 1). Starting from its partition sum Z, the sum over the number k of up-sites of C(N,k) exp(N (J m^2/2 + H m)/T) with m = (2k - N)/N, the free energy per site has an exact limit: (1/N) log Z tends to the largest value over y of log(2 cosh y) - (T y -..."
+    },
+    "T-0111": {
+      "id": "T-0111",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Metropolis Monte Carlo sampling",
+      "area": "Lattice models",
+      "module": "MapOfReality.Thermodynamics.T0111",
+      "path": "MapOfReality/Thermodynamics/T0111.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0111.lean",
+      "sha256": "164a1801693be8c5118bffea47289a4173370b6a3213ef6b0099b3424b585629",
+      "theorems": 42,
+      "lines": 528,
+      "summary": "Derived: On any finite set of states with real energies E, take the Metropolis rule with a proposal that is the same both ways: propose a move from x to y, accept it with chance min(1, exp(-beta (E(y) - E(x)))), otherwise stay at x. Its transition chances are in detailed balance with the Boltzmann weights exp(-beta E)/Z at every pair of states, so the Boltzmann distribution is stationary. If every state can be..."
+    },
+    "T-0116": {
+      "id": "T-0116",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Boltzmann's H-theorem for gases",
+      "area": "Kinetic equations",
+      "module": "MapOfReality.Thermodynamics.T0116",
+      "path": "MapOfReality/Thermodynamics/T0116.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0116.lean",
+      "sha256": "f3f791b6bcd2c2ebbb247514e34f5f1fcd496e76142dc6f9330c73bb920fd8da",
+      "theorems": 165,
+      "lines": 2658,
+      "summary": "Boltzmann's H-theorem is proved in full on any finite-dimensional real inner product velocity space (including three-dimensional Euclidean space) with its Lebesgue volume and continuous unit sphere of scattering directions. From the exact elastic binary collision map and isotropic collision kernel, conservation of momentum and kinetic energy, collision involution, kernel microreversibility, and invariance of the..."
+    },
+    "T-0117": {
+      "id": "T-0117",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "BBGKY hierarchy of distributions",
+      "area": "Kinetic equations",
+      "module": "MapOfReality.Thermodynamics.T0117",
+      "path": "MapOfReality/Thermodynamics/T0117.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0117.lean",
+      "sha256": "6be863008855ab6f8f8f700f350fbf4154cc6d653e8d89390d136bc5d076ca20",
+      "theorems": 88,
+      "lines": 1626,
+      "summary": "For an arbitrary number of identical classical particles in any finite spatial dimension interacting through an external position-dependent force and pairwise position-dependent forces, integrating the full phase-space Liouville equation over the unkept particles yields the exact BBGKY hierarchy for every reduced distribution function. Differentiation under the integral sign in time and in the kept phase-space..."
+    },
+    "T-0128": {
+      "id": "T-0128",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Fluctuation probability from entropy",
+      "area": "Fluctuations and response",
+      "module": "MapOfReality.Thermodynamics.T0128",
+      "path": "MapOfReality/Thermodynamics/T0128.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0128.lean",
+      "sha256": "da2357d03e63a89916312ed0e7fc73499b73230e4fe5686925143ce5414a9cc8",
+      "theorems": 16,
+      "lines": 235,
+      "summary": "Complete. For every finite nonempty set of microstates and every macroscopic reading of them, with probability given by the share of microstates and entropy given by any function of the microstate count that is monotone, additive over products and positive at two: the entropy is proved to equal k times the logarithm of the count with k positive, and P(a) = P(b) exp((S(a) - S(b))/k) holds for every realized value..."
+    },
+    "T-0136": {
+      "id": "T-0136",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Negative absolute temperatures",
+      "area": "Ensembles",
+      "module": "MapOfReality.Thermodynamics.T0136",
+      "path": "MapOfReality/Thermodynamics/T0136.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0136.lean",
+      "sha256": "a17643be75f9c85f52e051eb6cd8ef7e524649a556f09beb84f90239347a31b2",
+      "theorems": 88,
+      "lines": 1496,
+      "summary": "For any measurable state space with a reference measure and a measurable energy function bounded above and not almost everywhere constant, maximizing Gibbs-Shannon entropy at fixed mean energy uniquely selects exponential equilibrium densities whose partition function converges at every inverse temperature below any admissible parameter, and for every finite reference measure at every negative inverse..."
+    },
+    "T-0157": {
+      "id": "T-0157",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Exact solution of spherical model",
+      "area": "Lattice models",
+      "module": "MapOfReality.Thermodynamics.T0157",
+      "path": "MapOfReality/Thermodynamics/T0157.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0157.lean",
+      "sha256": "74fed51bf5baeea1efbd64dd1eb136128df51220297e688336ab20cafae57dab",
+      "theorems": 254,
+      "lines": 3382,
+      "summary": "Unconditional. On the three-dimensional cubic lattice with the hard spherical constraint (free reflecting boundaries, nearest-neighbour gradient coupling K) the model is solved exactly from finite volume: for every K > 0 the pressure per site converges to the saddle formula with the gap z fixed by W3(z) = K; for K > Kc = W3(0) the squared magnetization converges to 1 - Kc/K; in a uniform field the magnetization..."
+    },
+    "T-0194": {
+      "id": "T-0194",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Crooks work fluctuation theorem",
+      "area": "Stochastic thermodynamics",
+      "module": "MapOfReality.Thermodynamics.T0194",
+      "path": "MapOfReality/Thermodynamics/T0194.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0194.lean",
+      "sha256": "b88066c9129b819b428adbc6916adc1205981c71e60294097be68819624de2cb",
+      "theorems": 57,
+      "lines": 1163,
+      "summary": "For any driven Markov process on an arbitrary measurable state space with a nonzero reference measure, inverse temperature beta, measurable energies having finite partition functions, and a finite control protocol whose interior thermal relaxation kernels satisfy detailed balance (or, more generally, time-reversal duality) with respect to the instantaneous Gibbs measures, the forward path law has density exp(beta..."
+    },
+    "T-0206": {
+      "id": "T-0206",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "O(n) model and self-avoiding walks",
+      "area": "Lattice models",
+      "module": "MapOfReality.Thermodynamics.T0206",
+      "path": "MapOfReality/Thermodynamics/T0206.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0206.lean",
+      "sha256": "a86a8ae45facada3dd9120c2cc82ddff6641239fd6fe2c40e1a5bd7771c817b6",
+      "theorems": 130,
+      "lines": 2347,
+      "summary": "For any finite simple graph, independent spins uniform on the sphere of squared radius n in R^n with the Boltzmann weight exp(K sum_{e={u,v}} s_u . s_v) admit convergent power series in the coupling K for both the partition function and the single-component two-point function at every integer n >= 1. Using the spherical Wick identity derived from Gaussian integration in Cartesian and polar coordinates, every..."
+    },
+    "T-0225": {
+      "id": "T-0225",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Random energy model freezing",
+      "area": "Disorder and glasses",
+      "module": "MapOfReality.Thermodynamics.T0225",
+      "path": "MapOfReality/Thermodynamics/T0225.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0225.lean",
+      "sha256": "1c46444d35ffea4def318a6066df5ecf598986075ddb0e99b1774b04b4fd206a",
+      "theorems": 38,
+      "lines": 423,
+      "summary": "For the random energy model with k^N energy levels at system size N (integer k >= 2), where each level energy is Gaussian with mean zero and variance N v and energies at each size are pairwise independent, the following hold with probability one simultaneously for all temperatures: the minimum energy per unit converges to -sqrt(2 v ln k), and the free energy per unit at temperature T converges to -T ln k - v/(2T)..."
+    },
+    "T-0231": {
+      "id": "T-0231",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Anomalous diffusion from waiting times",
+      "area": "Brownian motion and stochastic dynamics",
+      "module": "MapOfReality.Thermodynamics.T0231",
+      "path": "MapOfReality/Thermodynamics/T0231.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0231.lean",
+      "sha256": "e67940229d908b486d66f5f096f1a67560b5aacca943e779bca77b45476ac99c",
+      "theorems": 37,
+      "lines": 387,
+      "summary": "A walker on the integer line starts at the origin, waits a random whole number of ticks, then steps one unit left or right with equal chance, and repeats with independent identically distributed waits. Its averages at each time are given by the exact first-renewal recursion. Proved: the mean square displacement at time n equals the expected number of steps taken by time n. If the chance of waiting longer than n..."
+    },
+    "T-0270": {
+      "id": "T-0270",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Prigogine-Defay ratio",
+      "area": "Disorder and glasses",
+      "module": "MapOfReality.Thermodynamics.T0270",
+      "path": "MapOfReality/Thermodynamics/T0270.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0270.lean",
+      "sha256": "ff1514eaa028cf0ed4e9e33e3ac4ffec05e1ce9f9a7b0cb1ceb08a78190a74e6",
+      "theorems": 9,
+      "lines": 230,
+      "summary": "For a system with a Gibbs function of temperature, pressure and internal parameters, entropy is minus the temperature derivative and volume is the pressure derivative, both at fixed internal parameters, and each response jump is the relaxed response minus the response with the internal parameters frozen at their equilibrium values. When the equilibrium values minimize the Gibbs function near the state considered..."
+    },
+    "T-0272": {
+      "id": "T-0272",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Generalized random energy model",
+      "area": "Disorder and glasses",
+      "module": "MapOfReality.Thermodynamics.T0272",
+      "path": "MapOfReality/Thermodynamics/T0272.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0272.lean",
+      "sha256": "08b8a0d1e42e150a51c79078b968a37d4a994279ccd58da500018370b3ee070e",
+      "theorems": 82,
+      "lines": 1390,
+      "summary": "Generalized random energy model with any finite number d of levels and arbitrary positive level entropies s_k and variances v_k: each node at level k has ceil(exp(n s_k)) branches, each edge carries an independent centred Gaussian of variance n v_k, and the energy of a configuration is the sum along its root-to-leaf path, so energies are correlated through shared ancestry. Proved with no further assumption: for..."
+    },
+    "T-0274": {
+      "id": "T-0274",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Settling of a part beside a bath of flipping cells",
+      "area": "Ensembles",
+      "module": "MapOfReality.Thermodynamics.T0274",
+      "path": "MapOfReality/Thermodynamics/T0274.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0274.lean",
+      "sha256": "86541c77a02412c7730295ff82fefd992d2f38fbb0d6bb663e964fa4c0432d9f",
+      "theorems": 40,
+      "lines": 493,
+      "summary": "A finite part has states whose energies are whole numbers of a unit c > 0. Each allowed move of the part changes its energy by exactly one unit, and the allowed moves connect all of its states. A finite, nonempty bath consists of two-state cells, each empty or holding one unit. In one tick a reservoir fills a given empty cell with chance proportional to p and empties a given full cell with chance proportional to..."
+    },
+    "T-0277": {
+      "id": "T-0277",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Between two groups of two-level cells a unit is likelier to pass toward the group with the lower shell ratio",
+      "area": "Second law",
+      "module": "MapOfReality.Thermodynamics.T0277",
+      "path": "MapOfReality/Thermodynamics/T0277.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0277.lean",
+      "sha256": "eb837f674ce515703419d5952b592f17caad85ddc9362c984b723c8aef7fc0b9",
+      "theorems": 34,
+      "lines": 489,
+      "summary": "Take two-level cells split into two groups, where each tick picks a giving cell and a taking cell evenly and independently, and a refused posting changes nothing. In one tick a unit is more likely to enter a group than to exit it exactly when that group has the lower ratio of filled cells to empty cells, and the two chances are equal exactly when the ratios tie. Over many ticks, from any starting arrangement, the..."
+    },
+    "T-0278": {
+      "id": "T-0278",
+      "domain": "T",
+      "domain_name": "Heat and statistical physics",
+      "title": "Over many ticks a group's mean units go to its share, and their spread settles",
+      "area": "Second law",
+      "module": "MapOfReality.Thermodynamics.T0278",
+      "path": "MapOfReality/Thermodynamics/T0278.lean",
+      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Thermodynamics/T0278.lean",
+      "sha256": "8ddf392cee9e793d1819dd2ae434b488c976177a0caf7bfcae6a7373aba18d90",
+      "theorems": 38,
+      "lines": 535,
+      "summary": "Take cells that each hold up to the same fixed number of units, where each tick picks a giving cell and a taking cell evenly and independently, units pass only between cells in contact, and a refused posting changes nothing. When contact runs both ways and links all the cells, the average number of units held by any group of cells goes, over many ticks and from any start, to that group's share, which is its..."
+    }
+  }
+}
