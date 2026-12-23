@@ -9,16 +9,16 @@ Standalone, machine-verified Lean 4 proofs backing unconditional derived laws on
 
 ## Current Verified Coverage
 
-- **Verified Lean 4 modules:** 6
-- **Derived `/map/` squares linked:** 6
-- **Proved theorems and lemmas:** 492
-- **Total Lean 4 lines:** 6,620
+- **Verified Lean 4 modules:** 3
+- **Derived `/map/` squares linked:** 3
+- **Proved theorems and lemmas:** 140
+- **Total Lean 4 lines:** 2,276
 - **Lean toolchain:** `leanprover/lean4:v4.27.0-rc1` (`autoImplicit = false`, `warningAsError = true`)
 - **Axiom basis:** Strictly Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`), zero `sorry`, zero `admit`, zero `native_decide`, zero `axiom`/`opaque`/`unsafe`/`partial`/`implemented_by`/`extern` declarations.
 
 | Code | Domain | Directory | Squares |
 |---|---|---|---|
-| `F` | Foundations and mathematics | `Foundations/` | 5 |
+| `F` | Foundations and mathematics | `Foundations/` | 2 |
 | `S` | Space, time and relativity | `Relativity/` | 1 |
 
 *(Multi-square modules covering multiple derived squares in one proof appear under `MapOfReality/Bundles/` and are indexed per square in `manifest.json` with their `bundle_squares` count.)*
@@ -32,8 +32,8 @@ python3 scripts/airlock_lint.py
 
 # 2. Download precompiled Mathlib cache and build + audit a single square
 lake exe cache get
-lake build MapOfReality.Foundations.F0199
-python3 scripts/audit_axioms.py --module MapOfReality.Foundations.F0199
+lake build MapOfReality.Foundations.F0228
+python3 scripts/audit_axioms.py --module MapOfReality.Foundations.F0228
 
 # 3. Or build and audit the entire library
 lake build
@@ -44,7 +44,7 @@ Every commit and automated update to this repository is gated on GitHub Actions 
 
 ## Machine-Readable Index
 
-[`manifest.json`](https://raw.githubusercontent.com/jonwashburn/map-of-reality-lean/main/manifest.json) maps each `/map/` square ID (such as `F-0199` or `S-0044`) to its Lean 4 module path, GitHub URL, SHA-256 hash, module theorem count, bundle size, and plain-English summary. The live page at [recognitionphysics.org/map/](https://recognitionphysics.org/map/) reads this manifest directly to link each square to its proof.
+[`manifest.json`](https://raw.githubusercontent.com/jonwashburn/map-of-reality-lean/main/manifest.json) maps each `/map/` square ID (such as `F-0228` or `S-0044`) to its Lean 4 module path, GitHub URL, SHA-256 hash, module theorem count, bundle size, and plain-English summary. The live page at [recognitionphysics.org/map/](https://recognitionphysics.org/map/) reads this manifest directly to link each square to its proof.
 
 ## License
 
