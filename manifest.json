@@ -19,60 +19,18 @@
     "S",
     "T"
   ],
-  "updated_utc": "2026-12-23T15:18:40Z",
+  "updated_utc": "2026-12-23T19:19:43Z",
   "summary": {
-    "modules": 6,
-    "squares": 6,
-    "theorems": 492,
-    "lines": 6620,
+    "modules": 3,
+    "squares": 3,
+    "theorems": 140,
+    "lines": 2276,
     "by_domain": {
-      "F": 5,
+      "F": 2,
       "S": 1
     }
   },
   "modules": [
-    {
-      "module": "MapOfReality.Foundations.F0199",
-      "path": "MapOfReality/Foundations/F0199.lean",
-      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0199.lean",
-      "squares": [
-        "F-0199"
-      ],
-      "domains": [
-        "F"
-      ],
-      "sha256": "17bd045893fb04e65cd748e9841e708a2fd8cba713118b7f4ad7ae616ee7e08b",
-      "lines": 1187,
-      "theorems": 94
-    },
-    {
-      "module": "MapOfReality.Foundations.F0200",
-      "path": "MapOfReality/Foundations/F0200.lean",
-      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0200.lean",
-      "squares": [
-        "F-0200"
-      ],
-      "domains": [
-        "F"
-      ],
-      "sha256": "f7cda7f319711cd163f5e325d2d6ffde6ece93a6d92da59d5e5f6c15a6fe77a5",
-      "lines": 1667,
-      "theorems": 135
-    },
-    {
-      "module": "MapOfReality.Foundations.F0202",
-      "path": "MapOfReality/Foundations/F0202.lean",
-      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0202.lean",
-      "squares": [
-        "F-0202"
-      ],
-      "domains": [
-        "F"
-      ],
-      "sha256": "a3719df4586148a8519dd8430318387a32a05bd154098efa93e5ca7be3500fd5",
-      "lines": 1490,
-      "theorems": 123
-    },
     {
       "module": "MapOfReality.Foundations.F0228",
       "path": "MapOfReality/Foundations/F0228.lean",
@@ -117,51 +75,6 @@
     }
   ],
   "squares": {
-    "F-0199": {
-      "id": "F-0199",
-      "domain": "F",
-      "domain_name": "Foundations and mathematics",
-      "title": "No front leaves the cube; no two-wave packet outruns the wave in the ball",
-      "area": "The law of motion of the record",
-      "module": "MapOfReality.Foundations.F0199",
-      "path": "MapOfReality/Foundations/F0199.lean",
-      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0199.lean",
-      "sha256": "17bd045893fb04e65cd748e9841e708a2fd8cba713118b7f4ad7ae616ee7e08b",
-      "module_theorems": 94,
-      "module_lines": 1187,
-      "bundle_squares": 1,
-      "summary": "With a four-account record mapped to integer coordinates in half-edge units along the four alternate cube corners (1, 1, 1), (1, -1, -1), (-1, 1, -1), and (-1, -1, 1), each debit or credit posting changes every axis coordinate by half an edge, and each debit-and-credit move pair changes every axis coordinate by at most one edge (either staying fixed or stepping along one of the twelve face diagonals)."
-    },
-    "F-0200": {
-      "id": "F-0200",
-      "domain": "F",
-      "domain_name": "Foundations and mathematics",
-      "title": "One frequency for a body on the 24 bonds, and a direction term that vanishes with its mass",
-      "area": "The law of motion of the record",
-      "module": "MapOfReality.Foundations.F0200",
-      "path": "MapOfReality/Foundations/F0200.lean",
-      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0200.lean",
-      "sha256": "f7cda7f319711cd163f5e325d2d6ffde6ece93a6d92da59d5e5f6c15a6fe77a5",
-      "module_theorems": 135,
-      "module_lines": 1667,
-      "bundle_squares": 1,
-      "summary": "For a body obeying the four-state law on the 24 bonds (two two-tick steps, sixteen one-tick half-diagonal steps, and six spatial cube edges) with bond-class weights 1, 1/2, and 1, the dispersion determinant for decaying plane waves collapses from a quartic to a quadratic polynomial in the hyperbolic cosine of the decay rate."
-    },
-    "F-0202": {
-      "id": "F-0202",
-      "domain": "F",
-      "domain_name": "Foundations and mathematics",
-      "title": "A wave law on the 24 bonds with no direction term at second order",
-      "area": "The law of motion of the record",
-      "module": "MapOfReality.Foundations.F0202",
-      "path": "MapOfReality/Foundations/F0202.lean",
-      "github_url": "https://github.com/jonwashburn/map-of-reality-lean/blob/main/MapOfReality/Foundations/F0202.lean",
-      "sha256": "a3719df4586148a8519dd8430318387a32a05bd154098efa93e5ca7be3500fd5",
-      "module_theorems": 123,
-      "module_lines": 1490,
-      "bundle_squares": 1,
-      "summary": "For the equal-weight scalar wave law summed over the 24 lattice bonds (2 two-tick steps, 16 one-tick half-cube-diagonal steps, and 6 zero-tick cube-edge steps, each of squared length 4 in tick and half-cube-edge coordinates), every real or complex decaying plane wave solves the law exactly when its time factor satisfies the quadratic shell equation, yielding a unique nonnegative decay rate at every wave vector."
-    },
     "F-0228": {
       "id": "F-0228",
       "domain": "F",
